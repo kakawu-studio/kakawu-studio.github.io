@@ -92,50 +92,51 @@ lift.addEventListener('click', e => { if (e.target===lift) lift.close(); });
 /* ---------- sushi bar ---------- */
 const DISH = (()=>{ const g={}; D.dishes.forEach(d=>(g[d.k]=g[d.k]||[]).push(d)); const o=[], ks=['red','blue','green','red','yellow','blue']; let n=0; while(o.length<D.dishes.length){ const k=ks[n++%ks.length]; if(g[k]&&g[k].length) o.push(g[k].shift()); } return o; })(), byId = Object.fromEntries(DISH.map(d=>[d.id,d]));
 const KINDS = ['red','yellow','green','blue'];
-const SEAL = {red:['設','D'],yellow:['繪','P'],green:['遊','G'],blue:['AI','AI']};
-const wall = $('#wall'), peek = $('#peek');
-let fEls = [];
+const ROOM = {red:{who:'img/yy-office.webp'},yellow:{who:'img/xs-float.webp'},green:{who:'img/yl-knit.webp'},blue:{who:'img/yy-flight.webp'}};
+const wall = $('#wall');
+const hasImg = d => d.img && d.t!=='note';
+const short = d => (isEN()?d.en:d.zh);
+function pins(k){ const ds = D.dishes.filter(d=>d.k===k), im = ds.filter(hasImg).slice(0,3);
+  const list = im.length>=2 ? im : ds.slice(0,3);
+  return list.map(d => hasImg(d) ? `<span class="pin"><img src="${esc(d.img)}" alt="" loading="lazy"></span>` : `<span class="pin t"><span>${esc(short(d))}</span></span>`).join(''); }
 function renderDishes(){
-  wall.innerHTML = KINDS.map(k => { const K = D.kinds[k], ds = D.dishes.filter(d=>d.k===k);
-    return `<section class="mw ${k}" id="m-${k}" style="--rc:${KC[k]}"><header class="mw-h"><i class="seal">${T(...SEAL[k])}</i><b>${TL(K.name)}</b><span>${TL(K.motto)}</span><small>${String(ds.length).padStart(2,'0')} ${T('品','ITEMS')}</small></header>
-    <div class="mw-row">${ds.map((d,i)=>{ const r = ((d.id.length*7+i*13)%5-2)*.6; return `<a class="fuda" href="#d-${esc(d.id)}" data-id="${esc(d.id)}" style="--r:${r}deg"><b>${esc(isEN()?d.en:d.zh)}</b><em>${TL(d.menu||{zh:'洽詢',en:'Ask'})}</em>${d.b?`<span class="cp">${T('概念提案','CONCEPT')}</span>`:''}<span class="st">${T('已點','IN')}</span></a>`; }).join('')}</div></section>`; }).join('');
-  fEls = [...wall.querySelectorAll('.fuda')];
-  wall.querySelectorAll('.mw-row').forEach(r=>r.style.setProperty('--rw', r.scrollWidth-16+'px'));
-  }
-const LINES = [['要吃什麼自己點。','Order whatever you like.'],['牆上的木牌都能點，點進去看完整作品。','Every plaque on the wall is a dish. Tap in for the full work.'],['設計師那排，越怪越好吃。','The designer row: the weirder, the tastier.'],['繪本很適合配睡前。','Picture books go best before bed.'],['遊戲玩完記得回來結帳。','Play the games, then come back to pay.'],['AI 服務：苦工都給 AI。','AI services: AI does the chores.']];
+  wall.innerHTML = KINDS.map((k,i) => { const K = D.kinds[k], ds = D.dishes.filter(d=>d.k===k);
+    return `<a class="room" href="#room-${k}" style="--rc:${KC[k]}">
+    <div class="sign"><span class="n">ROOM 0${i+1}</span><span class="occ">${T('試穿中','OCCUPIED')}</span></div>
+    <div class="booth"><div class="crail"></div><div class="mirror"><div>${pins(k)}</div></div><img class="who" src="${ROOM[k].who}" alt="" loading="lazy"><div class="curtain l"></div><div class="curtain r"></div></div>
+    <div class="cap"><div class="t"><i></i><b>${TL(K.name)}</b></div><em>${TL(K.motto)}</em><small>${String(ds.length).padStart(2,'0')} ${T('件','LOOKS')} · ${ds.slice(0,4).map(short).map(esc).join(T('、',', '))}${ds.length>4?T(' 等',' …'):''}</small><span class="go">${T('拉開簾子 →','STEP INSIDE →')}</span></div></a>`; }).join(''); }
+const LINES = [['四間試衣間，隨便進。','Four fitting rooms. Walk right in.'],['設計師那間，越怪越好看。','The designer room: the weirder, the better.'],['繪本那間，適合配睡前。','The picture-book room goes best before bed.'],['遊戲那間，玩完記得回來。','Play in the game room, then come back.'],['AI 那間，苦工都給 AI。','The AI room: AI does the chores.'],['喜歡就加進試穿清單。','Like it? Add it to your fitting list.']];
 let li2 = 0; function say(txt){ const b = $('#bubble'); b.innerHTML = txt || T(...LINES[li2%LINES.length]); b.classList.remove('swap'); b.offsetWidth; b.classList.add('swap'); }
 say(); if (!RM) setInterval(()=>{ li2++; if (!$('#home').hidden) say(); }, 4200);
-function psize(){ wall.querySelectorAll('.mw-row').forEach(r=>r.style.setProperty('--rw', r.scrollWidth-16+'px')); }
-function showPeek(el){ const d = byId[el.dataset.id]; if (!d) return;
-  const pic = d.img && d.t!=='note' ? `<div class="ph"><img src="${esc(d.img)}" alt=""></div>` : `<div class="ph paper">${TL(d.lead)}</div>`;
-  peek.innerHTML = `${pic}<h4>${esc(isEN()?d.en:d.zh)}</h4>${d.img&&d.t!=='note'?`<p>${TL(d.lead)}</p>`:''}<div class="go"><span>${TL(d.menu||{zh:'洽詢',en:'Ask'})}</span><span>${T('點進去看 →','Tap to open →')}</span></div>`;
-  const r = el.getBoundingClientRect(), W = 270, H = peek.offsetHeight || 300;
-  let x = r.left + r.width/2 - W/2; x = Math.max(12, Math.min(innerWidth-W-12, x));
-  let y = r.bottom + 14; if (y + H > innerHeight - 10) y = Math.max(10, r.top - H - 14);
-  peek.style.left = x+'px'; peek.style.top = y+'px'; peek.classList.add('on'); }
-function hidePeek(){ peek.classList.remove('on'); }
-wall.addEventListener('pointerover', e => { if (e.pointerType!=='mouse') return; const f = e.target.closest('.fuda'); if (f) showPeek(f); });
-wall.addEventListener('pointerout', e => { const f = e.target.closest('.fuda'); if (f && !f.contains(e.relatedTarget)) hidePeek(); });
-wall.addEventListener('focusin', e => { const f = e.target.closest('.fuda'); if (f && f.matches(':focus-visible')) showPeek(f); });
-wall.addEventListener('focusout', hidePeek);
-addEventListener('scroll', hidePeek, {passive:true});
-wall.addEventListener('click', e => { const f = e.target.closest('.fuda'); if (!f) return; hidePeek(); shutter(.2); });
+function psize(){}
+wall.addEventListener('click', e => { if (e.target.closest('.room')) shutter(.25); });
+function cover(d){ const nm = short(d), zh = /[一-鿿]/.test(nm), K = D.kinds[d.k];
+  return `<div class="cover"><span class="k">KAKA WU · ${esc((isEN()?K.name.en:K.name.zh).toUpperCase())}</span><b class="${zh?'zh':''}">${esc(nm)}</b><i></i>${d.label?`<span class="k">${esc(d.label)}</span>`:''}</div>`; }
+function roomPage(k){ const K = D.kinds[k], ds = D.dishes.filter(d=>d.k===k), i = KINDS.indexOf(k);
+  let h = `<section class="pg-hero" style="--rc:${KC[k]};background:radial-gradient(60% 80% at 80% 20%,${KC[k]}55,#0000 70%),#0f0d0e"><div class="pg-in"><a class="back" href="#bar">← ${T('回後台試衣間','Back to the fitting rooms')}</a><div class="pg-grid"><div>
+   <span class="kind"><i></i>ROOM 0${i+1} · ${String(ds.length).padStart(2,'0')} ${T('件作品','LOOKS')}</span>
+   <h1 class="zhh">${TL(K.name)}</h1><p class="lead" style="color:#c9b292;font-family:'Noto Serif TC',serif;font-weight:700">${TL(K.motto)}</p><p class="lead">${TL(K.desc)}</p></div>
+   <div class="pg-fig"><img src="${ROOM[k].who}" alt=""></div></div></div></section>
+  <section class="pg-sec" style="--rc:${KC[k]}"><div class="lb-grid">${ds.map((d,n)=>`<a class="lb" href="#d-${esc(d.id)}" style="--rc:${KC[k]}"><div class="lb-img">${hasImg(d)?`<img src="${esc(d.img)}" alt="" loading="lazy" class="${d.t==='obj'?'':'flat'}">`:cover(d)}${d.b?`<span class="lb-cp">${T('概念提案','CONCEPT')}</span>`:''}</div>
+    <div class="lb-meta"><span class="no">No.${String(n+1).padStart(2,'0')}</span><h3>${esc(short(d))}</h3><p>${TL(d.lead)}</p><div class="lb-foot"><b>${TL(d.menu||{zh:'洽詢',en:'Ask'})}</b><span>${T('看作品 →','VIEW →')}</span></div></div></a>`).join('')}</div></section>
+  <section class="pg-sec"><h2 style="max-width:1240px;margin:0 auto 18px">${T('其他試衣間','Other rooms')}</h2><div class="rnav">${KINDS.filter(x=>x!==k).map(x=>`<a href="#room-${x}" style="--rc:${KC[x]}"><img src="${ROOM[x].who}" alt=""><span><small>ROOM 0${KINDS.indexOf(x)+1}</small><b>${TL(D.kinds[x].name)}</b></span></a>`).join('')}</div></section>`;
+  return h; }
 
 /* ---------- order tray ---------- */
 const order = [];
 function ding(){ if (!sound||!AC) return; const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain(); o.type='sine'; o.frequency.setValueAtTime(1320,t); o.frequency.exponentialRampToValueAtTime(880,t+.25); g.gain.setValueAtTime(.12,t); g.gain.exponentialRampToValueAtTime(.001,t+.4); o.connect(g).connect(AC.destination); o.start(t); o.stop(t+.4); }
 function addOrder(id){ if (!order.includes(id)){ order.push(id); if (!play('sparkle',.8)) ding(); } renderTray(); }
-function renderTray(){ const st = $('#stack'); st.innerHTML = order.length ? order.map(id=>`<i style="--rc:${KC[byId[id].k]}" title="${esc(isEN()?byId[id].en:byId[id].zh)}"></i>`).join('') : `<span class="empty">${T('托盤上還是空的。','Nothing on your tray yet.')}</span>`;
+function renderTray(){ const st = $('#stack'); st.innerHTML = order.length ? order.map(id=>`<i style="--rc:${KC[byId[id].k]}" title="${esc(isEN()?byId[id].en:byId[id].zh)}"></i>`).join('') : `<span class="empty">${T('清單上還是空的。','Your list is empty.')}</span>`;
   const c = {red:0,yellow:0,green:0,blue:0}; order.forEach(id=>c[byId[id].k]++);
   $('#sum').innerHTML = order.length ? KINDS.filter(k=>c[k]).map(k=>`${TL(D.kinds[k].name)} ${c[k]}`).join('・') : '';
-  fEls.forEach(el=>el.classList.toggle('taken', order.includes(el.dataset.id))); }
+ }
 $('#clear').onclick = () => { if (order.length) play('aww',.5); order.length = 0; renderTray(); $('#receipt').classList.remove('show'); };
-$('#pay').onclick = () => { const r = $('#receipt'); if (!order.length){ say(T('先拿一道再結帳。','Take a dish first.')); return; }
+$('#pay').onclick = () => { const r = $('#receipt'); if (!order.length){ say(T('先挑一件再送出。','Pick something first.')); return; }
   const en = isEN(), lines = order.map((id,n)=>`${n+1}. [${en?D.kinds[byId[id].k].name.en:D.kinds[byId[id].k].name.zh}] ${en?byId[id].en:byId[id].zh}`);
-  const subj = en ? `Order from the menu wall (${order.length} items)` : `kaka 的點餐單（${order.length} 道）`;
+  const subj = en ? `Fitting list (${order.length} items)` : `kaka 的試穿清單（${order.length} 件）`;
   const body = (en?'Hi kaka, I\'d like to talk about:\n\n':'kaka 你好，我想洽詢以下項目：\n\n')+lines.join('\n')+(en?'\n\nCompany / brand:\nUse / category:\nTerritory & timing:\n':'\n\n公司／品牌：\n用途／品類：\n地區與時程：\n');
   r.textContent = (en?`To: ${EMAIL}\nSubject: `:`寄給：${EMAIL}\n主旨：`)+subj+'\n\n'+body+(en?'\n(If your mail app didn\'t open, copy this into an email.)':'\n（如果郵件程式沒有開啟，請複製以上內容寄出。）'); r.classList.add('show');
-  say(T('出餐中……','Your order is coming…')); if (!play('fanfare',.7)) ding();
+  say(T('送出中……','Sending…')); if (!play('fanfare',.7)) ding();
   location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`; };
 
 /* ---------- curtain call ---------- */
@@ -143,8 +144,8 @@ const A = D.about;
 $('#ab-tag').innerHTML = TL(A.tagline); $('#ab-text').innerHTML = TL(A.text); $('#ab-dna').innerHTML = TL(A.dna);
 $('#ab-alias').innerHTML = A.studios.map(s=>`<span>${esc(s)}</span>`).join('') + `<span style="border-color:var(--red);color:var(--red)">= kaka Wu</span>`;
 $('#ab-shops').innerHTML = A.shops.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join('') + `<span style="color:#b9a58c">${TL(A.shopsText)}</span>`;
-$('#roles').innerHTML = KINDS.map((k,i) => { const K = D.kinds[k]; return `<a class="role" href="#bar" data-k="${k}" style="--rc:${KC[k]}"><div class="dot"></div><span class="mono" style="color:var(--mute)">0${i+1}</span><b>${TL(K.name)}</b><i>${TL(K.motto)}</i></a>`; }).join('');
-$('#roles').addEventListener('click', e => { const a = e.target.closest('.role'); if (!a) return; e.preventDefault(); const m = $('#m-'+a.dataset.k); if (!m) return; m.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'}); m.classList.remove('flash'); m.offsetWidth; m.classList.add('flash'); });
+$('#roles').innerHTML = KINDS.map((k,i) => { const K = D.kinds[k]; return `<a class="role" href="#room-${k}" data-k="${k}" style="--rc:${KC[k]}"><div class="dot"></div><span class="mono" style="color:var(--mute)">0${i+1}</span><b>${TL(K.name)}</b><i>${TL(K.motto)}</i></a>`; }).join('');
+
 $('#ft-mail').href = 'mailto:'+EMAIL; $('#ft-mail').textContent = EMAIL;
 
 /* ---------- viewer ---------- */
@@ -181,11 +182,11 @@ function dishPage(d){ const K = D.kinds[d.k], rc = KC[d.k];
   const figure = d.t==='cssbook' ? `<div class="food cssbook" style="--cv:${esc(d.cover)};--d:320px;position:relative;left:auto;bottom:auto;translate:none">${esc(isEN()?d.en:d.zh)}</div>`
     : d.t==='note' ? `<div class="food note" style="--d:320px;position:relative;left:auto;bottom:auto;translate:none">${esc(d.label)}</div>`
     : `<img class="${d.t==='obj'?'':'flat'}" src="${esc(d.img)}" alt="">`;
-  let h = `<section class="pg-hero" style="background:radial-gradient(60% 80% at 80% 20%,${rc}55,#0000 70%),#0f0d0e"><div class="pg-in"><a class="back" href="#bar">← ${T('回壽司吧','Back to the bar')}</a><div class="pg-grid"><div>
+  let h = `<section class="pg-hero" style="background:radial-gradient(60% 80% at 80% 20%,${rc}55,#0000 70%),#0f0d0e"><div class="pg-in"><a class="back" href="#room-${d.k}">← ${T('回'+K.name.zh+'試衣間','Back to the '+K.name.en+' room')}</a><div class="pg-grid"><div>
    <span class="kind" style="--rc:${rc}"><i></i>${TL(K.plate)} · ${TL(K.name)}</span>
    <h1 class="zhh">${T(esc(d.zh),esc(d.en))}</h1><p class="lead">${TL(d.lead)}</p>
    ${d.status?`<div class="chips2"><span>${TL(d.status)}</span></div>`:''}${d.b?`<p><span class="dis2">${DIS}</span></p>`:''}
-   <div class="pg-acts"><button class="btn fill" data-add="${d.id}" type="button">${order.includes(d.id)?T('已在點餐單 ✓','In your order ✓'):T('加進點餐單 +','Add to order +')}</button><a class="btn" href="${mailto('洽詢：'+d.zh,'Inquiry: '+d.en)}">${T('直接寫信詢問','Email me')}</a></div>
+   <div class="pg-acts"><button class="btn fill" data-add="${d.id}" type="button">${order.includes(d.id)?T('已在試穿清單 ✓','On your list ✓'):T('加進試穿清單 +','Add to fitting list +')}</button><a class="btn" href="${mailto('洽詢：'+d.zh,'Inquiry: '+d.en)}">${T('直接寫信詢問','Email me')}</a></div>
   </div><div class="pg-fig">${figure}</div></div></div></section>`;
   if (d.stats) h += `<section class="pg-sec" style="padding-top:0"><div class="pg-in"><div class="stats" style="--rc:${rc}">${d.stats.map(s=>`<div><b>${esc(s[0])}</b><span>${TL(s[1])}</span></div>`).join('')}</div></div></section>`;
   if (d.chars) h += `<section class="pg-sec"><div class="pg-in"><h2>${T('角色後台','Backstage')}</h2><div class="cards">${d.chars.map(c=>{ const C = CH[c]; return `<a class="dk" href="#ip-${c}" style="text-decoration:none"><div class="cv" style="background:${C.bg};display:grid;place-items:center"><img src="${esc(C.hero)}" alt="" style="object-fit:contain;padding:14px"></div><h3>${esc(C.name)}</h3><p>${TL(C.sub)}</p></a>`; }).join('')}</div></div></section>`;
@@ -222,7 +223,7 @@ page.addEventListener('click', e => {
   const ct = e.target.closest('[data-cat]'); if (ct){ openCat(ct.dataset.cat); return; }
   const im = e.target.closest('[data-img]'); if (im){ openImg(im.dataset.img, esc(im.dataset.cap||'')); return; }
   const sr = e.target.closest('[data-sr]'); if (sr){ const s = YL.find(x=>x.n==sr.dataset.sr); openImg(s.img, `<b>${String(s.n).padStart(2,'0')} ${esc(s.zh)} · ${esc(s.en)}</b><br>${s.solos.map(esc).join('<br>')}`); return; }
-  const ad = e.target.closest('[data-add]'); if (ad){ addOrder(ad.dataset.add); ad.innerHTML = T('已在點餐單 ✓','In your order ✓'); }
+  const ad = e.target.closest('[data-add]'); if (ad){ addOrder(ad.dataset.add); ad.innerHTML = T('已在試穿清單 ✓','On your list ✓'); }
 });
 page.addEventListener('input', e => { if (e.target.id==='sq') renderSeries(e.target.value); });
 
@@ -231,8 +232,9 @@ function route(){ const h = location.hash.slice(1);
   let html = null;
   if (h.startsWith('ip-') && CH[h.slice(3)]) html = charPage(h.slice(3));
   else if (h.startsWith('d-') && byId[h.slice(2)]) html = dishPage(byId[h.slice(2)]);
+  else if (h.startsWith('room-') && D.kinds[h.slice(5)]) html = roomPage(h.slice(5));
   if (html){ if (view==='home') lastHomeY = scrollY; page.innerHTML = html; renderSeries(); home.hidden = true; page.hidden = false; view = h; scrollTo(0,0);
-    document.title = (h.startsWith('ip-') ? CH[h.slice(3)].name : (isEN()?byId[h.slice(2)].en:byId[h.slice(2)].zh)) + ' — kaka Wu'; return; }
+    document.title = (h.startsWith('ip-') ? CH[h.slice(3)].name : h.startsWith('room-') ? TL(D.kinds[h.slice(5)].name) : (isEN()?byId[h.slice(2)].en:byId[h.slice(2)].zh)) + ' — kaka Wu'; return; }
   const wasPage = view!=='home'; page.hidden = true; home.hidden = false; view = 'home'; document.title = 'kaka Wu — The Conveyor Show';
   requestAnimationFrame(() => { size(); align(); psize(); const el = h && document.getElementById(h); if (el) el.scrollIntoView(); else if (wasPage) scrollTo(0,lastHomeY); }); }
 addEventListener('hashchange', route);
