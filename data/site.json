@@ -1,0 +1,1416 @@
+{
+ "contact": {
+  "email": "laolaomove@gmail.com"
+ },
+ "about": {
+  "name": "kaka Wu",
+  "tagline": {
+   "zh": "搞怪又可愛的 INTJ",
+   "en": "A weird-but-cute INTJ"
+  },
+  "dna": {
+   "zh": "把意想不到的東西直接做成日常用品本體——荷包蛋是帽子、拉麵是拖鞋；高飽和撞色、日系 POP、誇張立體元件；漂亮但普通不合格，要「這什麼鬼，但好想要」。",
+   "en": "Turning the unexpected into everyday objects: a fried egg becomes a hat, a bowl of ramen becomes slippers. High-saturation clashes, Japanese pop, exaggerated 3D details. Pretty-but-ordinary doesn't pass; it has to be \"what on earth is this, and why do I want it\"."
+  },
+  "text": {
+   "zh": "白天想的東西很奇怪，晚上就把它做成拖鞋；睡前寫繪本給小孩聽，醒來把昨晚的遊戲點子寫成程式；中間還幫全世界的賣家，把 AI 圖一張一張拆成能印刷的分層檔。四種身份共用同一個原則：不做平凡的交付。同樣的服務人人都能做，我的版本要比別人多想一層——讓拿到的人下一步更好用、更方便，這才叫作品。",
+   "en": "By day I think strange thoughts; by night I turn them into slippers. Before bed I write picture books for kids; when I wake up I code last night's game idea. In between, I split AI images into print-ready layered files for sellers all over the world. All four roles share one rule: no ordinary deliveries. Anyone can offer the same service; my version thinks one step further, so whatever you receive is easier to use next. That's what makes it a piece of work."
+  },
+  "studios": [
+   "NARASHA AI DESIGN",
+   "INTJ Studio",
+   "chomeng"
+  ],
+  "shops": [
+   [
+    "Fiverr",
+    "https://www.fiverr.com/laolaowu/convert-your-ai-art-into-a-fully-layered-psd-file"
+   ],
+   [
+    "Ko-fi",
+    "https://ko-fi.com/s/a95a2163a6"
+   ],
+   [
+    "Gumroad",
+    "https://jiangtheginger.gumroad.com/"
+   ],
+   [
+    "itch.io",
+    "https://wulaolaomama.itch.io/"
+   ]
+  ],
+  "shopsText": {
+   "zh": "蝦皮：搜尋「技能包合集」",
+   "en": "Shopee: search 技能包合集"
+  }
+ },
+ "kinds": {
+  "red": {
+   "name": {
+    "zh": "設計師",
+    "en": "Designer"
+   },
+   "plate": {
+    "zh": "紅皿",
+    "en": "Red plate"
+   },
+   "motto": {
+    "zh": "什麼都不奇怪",
+    "en": "Nothing is too weird"
+   },
+   "desc": {
+    "zh": "角色 IP 與產品設計：把意想不到的東西直接做成日常用品本體，高飽和撞色、日系 POP，越怪越想要。",
+    "en": "Character IP and product design: the unexpected turned into everyday objects. Saturated colour, Japanese pop, the weirder the better."
+   }
+  },
+  "yellow": {
+   "name": {
+    "zh": "繪本作家",
+    "en": "Picture-book author"
+   },
+   "plate": {
+    "zh": "玉子皿",
+    "en": "Egg plate"
+   },
+   "motto": {
+    "zh": "小故事，大道理",
+    "en": "Small stories, big truths"
+   },
+   "desc": {
+    "zh": "200+ 本兒童繪本，中英雙語創作，上架 Kobo、Google Play 圖書與 Ko-fi。",
+    "en": "200+ children's picture books, written twice in Chinese and English, on Kobo, Google Play Books and Ko-fi."
+   }
+  },
+  "green": {
+   "name": {
+    "zh": "遊戲開發者",
+    "en": "Game developer"
+   },
+   "plate": {
+    "zh": "抹茶皿",
+    "en": "Matcha plate"
+   },
+   "motto": {
+    "zh": "把想法做成能玩的",
+    "en": "Making ideas playable"
+   },
+   "desc": {
+    "zh": "HTML5 小遊戲開發，上架 CrazyGames、TapTap 國際版。點子不落地就只是點子，做成能玩的才算數。",
+    "en": "HTML5 games on CrazyGames and TapTap International. An idea only counts once you can play it."
+   }
+  },
+  "blue": {
+   "name": {
+    "zh": "AI 服務者",
+    "en": "AI services"
+   },
+   "plate": {
+    "zh": "青花皿",
+    "en": "Blue plate"
+   },
+   "motto": {
+    "zh": "讓 AI 替你工作",
+    "en": "Let AI do the work"
+   },
+   "desc": {
+    "zh": "AI 圖轉分層 PSD、包月服務、AI 工作流技能包與設計接案。AI 做苦工，我做判斷、補畫和逐層驗收。",
+    "en": "AI-to-layered-PSD, monthly plans, AI workflow packs and commissions. AI does the grunt work; I do the judgement, repainting and layer-by-layer checks."
+   }
+  }
+ },
+ "looks": [
+  {
+   "c": "yanyan",
+   "img": "yy-para",
+   "para": 1,
+   "h": 1.05,
+   "t": {
+    "zh": "空降",
+    "en": "Air drop"
+   },
+   "q": {
+    "zh": "準時出席是不可能的，空降比較快。",
+    "en": "Arriving on time is impossible. Parachuting in is faster."
+   },
+   "o": {
+    "zh": "卡其工裝連身衣、黑色墨鏡、YANYAN 降落傘",
+    "en": "Khaki utility jumpsuit, black sunglasses, YANYAN parachute"
+   }
+  },
+  {
+   "c": "xiaosan",
+   "img": "xs-float",
+   "h": 0.78,
+   "t": {
+    "zh": "泳池",
+    "en": "Pool day"
+   },
+   "q": {
+    "zh": "今天不營業，有事找我的游泳圈。",
+    "en": "Closed today. Talk to my float."
+   },
+   "o": {
+    "zh": "粉紅愛心墨鏡、蝴蝶結泳裝、草莓氣泡飲",
+    "en": "Pink heart sunglasses, bow swimsuit, strawberry soda"
+   }
+  },
+  {
+   "c": "yanlisa",
+   "img": "yl-knit",
+   "h": 0.85,
+   "t": {
+    "zh": "針織",
+    "en": "Knit"
+   },
+   "q": {
+    "zh": "珍珠是基本禮儀，表情不是。",
+    "en": "Pearls are basic manners. A smile is not."
+   },
+   "o": {
+    "zh": "手鉤針織連身恐龍裝、珍珠頭飾與耳環、紅色愛心",
+    "en": "Hand-crocheted dino suit, pearl headband and earrings, red heart"
+   }
+  },
+  {
+   "c": "yanyan",
+   "img": "yy-office",
+   "h": 1,
+   "t": {
+    "zh": "上班族",
+    "en": "Office"
+   },
+   "q": {
+    "zh": "開會可以，熱情不行。",
+    "en": "Meetings, yes. Enthusiasm, no."
+   },
+   "o": {
+    "zh": "黑色套裝、眼鏡、教鞭與一本不打算讀給你聽的書",
+    "en": "Black suit, glasses, pointer and a book she won't read to you"
+   }
+  },
+  {
+   "c": "xiaosan",
+   "img": "xs-chicken",
+   "h": 0.95,
+   "t": {
+    "zh": "炸雞",
+    "en": "Fried chicken"
+   },
+   "q": {
+    "zh": "先吃，其他事情等一下。",
+    "en": "Eat first. Everything else can wait."
+   },
+   "o": {
+    "zh": "酥脆炸雞連身裝、紅色蝴蝶結、番茄醬",
+    "en": "Crispy fried-chicken suit, red bow, ketchup"
+   }
+  },
+  {
+   "c": "yanyan",
+   "img": "yy-bride",
+   "h": 1,
+   "t": {
+    "zh": "新娘",
+    "en": "Bride"
+   },
+   "q": {
+    "zh": "人生大事，表情照舊。",
+    "en": "Big day. Same face."
+   },
+   "o": {
+    "zh": "緞面婚紗、頭紗與皇冠、捧花",
+    "en": "Satin gown, veil and tiara, bouquet"
+   }
+  },
+  {
+   "c": "yanyan",
+   "img": "yy-flight",
+   "h": 1,
+   "t": {
+    "zh": "空服員",
+    "en": "Flight crew"
+   },
+   "q": {
+    "zh": "請繫好安全帶，和你的期待。",
+    "en": "Fasten your seatbelt, and your expectations."
+   },
+   "o": {
+    "zh": "海軍藍制服、紅色絲巾、登機箱",
+    "en": "Navy uniform, red scarf, cabin suitcase"
+   }
+  },
+  {
+   "c": "yanyan",
+   "img": "yy-nurse",
+   "h": 1,
+   "t": {
+    "zh": "護理師",
+    "en": "Nurse"
+   },
+   "q": {
+    "zh": "打針不痛，看我比較痛。",
+    "en": "The shot won't hurt. My look might."
+   },
+   "o": {
+    "zh": "白色護士服、聽診器、針筒",
+    "en": "White uniform, stethoscope, syringe"
+   }
+  },
+  {
+   "c": "yanyan",
+   "img": "yy-delivery",
+   "h": 1,
+   "t": {
+    "zh": "外送員",
+    "en": "Delivery"
+   },
+   "q": {
+    "zh": "餐準時到，笑容另計。",
+    "en": "Food on time. Smiles cost extra."
+   },
+   "o": {
+    "zh": "橘色外送制服、鴨舌帽、紙箱",
+    "en": "Orange courier uniform, cap, parcel"
+   }
+  }
+ ],
+ "characters": {
+  "yanyan": {
+   "name": "YANYAN",
+   "sub": {
+    "zh": "厭世娃娃",
+    "en": "The world-weary doll"
+   },
+   "bg": "#f6b9d0",
+   "dark": 0,
+   "hero": "img/yy-para.webp",
+   "lead": {
+    "zh": "原創角色 IP，一張厭世臉配天馬行空的日常造型；PVC＋ABS 硬膠公仔、死臉不變；從貼圖、周邊一路延伸到 3C 配件設計合作，是所有設計線的起點。",
+    "en": "An original character IP: one world-weary face, endlessly imaginative everyday outfits. A PVC + ABS vinyl figure whose deadpan face never changes, extending from stickers and merch to 3C accessory design collaborations. Where every design line starts."
+   },
+   "traits": [
+    {
+     "zh": "INTJ",
+     "en": "INTJ"
+    },
+    {
+     "zh": "厭世臉",
+     "en": "Deadpan face"
+    },
+    {
+     "zh": "黑色鮑伯頭",
+     "en": "Black bob"
+    },
+    {
+     "zh": "招牌紅唇",
+     "en": "Signature red lips"
+    }
+   ],
+   "looks": [
+    [
+     "img/yy-para.webp",
+     {
+      "zh": "空降",
+      "en": "Air drop"
+     }
+    ],
+    [
+     "img/yy-office.webp",
+     {
+      "zh": "上班族",
+      "en": "Office"
+     }
+    ],
+    [
+     "img/yy-bride.webp",
+     {
+      "zh": "新娘",
+      "en": "Bride"
+     }
+    ],
+    [
+     "img/yy-flight.webp",
+     {
+      "zh": "空服員",
+      "en": "Flight crew"
+     }
+    ],
+    [
+     "img/yy-nurse.webp",
+     {
+      "zh": "護理師",
+      "en": "Nurse"
+     }
+    ],
+    [
+     "img/yy-delivery.webp",
+     {
+      "zh": "外送員",
+      "en": "Delivery"
+     }
+    ]
+   ],
+   "related": [
+    "r-3c",
+    "r-catalog",
+    "r-food"
+   ],
+   "deck": "ip"
+  },
+  "xiaosan": {
+   "name": "XIAOSAN",
+   "sub": {
+    "zh": "小三小姐",
+    "en": "Miss Xiaosan"
+   },
+   "bg": "#ff6a3d",
+   "dark": 0,
+   "hero": "img/xs-float.webp",
+   "lead": {
+    "zh": "另一位原創角色，有個性、有態度，專門承載那些「正經角色不能說的話」，發展成獨立的圖文與商品系列。",
+    "en": "Another original character with real attitude, here to say the things a well-behaved character can't, grown into her own illustration and product series."
+   },
+   "traits": [
+    {
+     "zh": "不想當正常人",
+     "en": "Refuses to be normal"
+    },
+    {
+     "zh": "食物造型",
+     "en": "Food costumes"
+    },
+    {
+     "zh": "厭世眼神",
+     "en": "Side-eye"
+    }
+   ],
+   "looks": [
+    [
+     "img/xs-float.webp",
+     {
+      "zh": "泳池",
+      "en": "Pool day"
+     }
+    ],
+    [
+     "img/xs-chicken.webp",
+     {
+      "zh": "炸雞",
+      "en": "Fried chicken"
+     }
+    ],
+    [
+     "img/full/miss-shrimp.webp",
+     {
+      "zh": "01 貓咪蝦：看什麼？我今天是海鮮系。",
+      "en": "01 Cat-shrimp: What? Today I'm seafood."
+     }
+    ],
+    [
+     "img/full/miss-toast.webp",
+     {
+      "zh": "02 奶油吐司：我不是早餐，我是今天的主角。",
+      "en": "02 Butter toast: Not breakfast. Today's main character."
+     }
+    ],
+    [
+     "img/full/miss-berry.webp",
+     {
+      "zh": "03 草莓奶：看起來很甜，不代表很好相處。",
+      "en": "03 Strawberry cream: Sweet-looking, not easy-going."
+     }
+    ],
+    [
+     "img/full/miss-boba.webp",
+     {
+      "zh": "05 珍珠奶茶：今天的情緒，需要加珍珠。",
+      "en": "05 Bubble tea: Today's mood needs extra pearls."
+     }
+    ],
+    [
+     "img/full/miss-chicken.webp",
+     {
+      "zh": "06 炸雞：先吃，其他事情等一下。",
+      "en": "06 Fried chicken: Eat first. Everything else can wait."
+     }
+    ]
+   ],
+   "related": [
+    "r-goods"
+   ],
+   "deck": "ip"
+  },
+  "yanlisa": {
+   "name": "YANLISA",
+   "sub": {
+    "zh": "針織掛件・YANYAN 延伸系列",
+    "en": "Crochet bag charms · a YANYAN spin-off"
+   },
+   "bg": "#2747d0",
+   "dark": 1,
+   "hero": "img/yl-knit.webp",
+   "lead": {
+    "zh": "針織／軟膠包包掛件，角色＝金捲髮、半瞇厭世眼、大紅唇、珍珠耳環的醜萌臉。2026/12/06–12/09 四天產出 70 個系列、280 個角色、350 張海報；每系列 4 角色＋1 大合照。",
+    "en": "Crochet and soft-vinyl bag charms: golden curls, half-closed world-weary eyes, big red lips and pearl earrings, ugly-cute. 70 series, 280 characters and 350 posters made in four days (6–9 Dec 2026); each series has 4 characters plus a group shot."
+   },
+   "traits": [
+    {
+     "zh": "金捲髮",
+     "en": "Golden curls"
+    },
+    {
+     "zh": "半瞇厭世眼",
+     "en": "Half-closed eyes"
+    },
+    {
+     "zh": "大紅唇",
+     "en": "Big red lips"
+    },
+    {
+     "zh": "珍珠耳環",
+     "en": "Pearl earrings"
+    }
+   ],
+   "stats": [
+    [
+     "70",
+     {
+      "zh": "個系列",
+      "en": "series"
+     }
+    ],
+    [
+     "280",
+     {
+      "zh": "個角色",
+      "en": "characters"
+     }
+    ],
+    [
+     "350",
+     {
+      "zh": "張海報",
+      "en": "posters"
+     }
+    ]
+   ],
+   "links": [
+    [
+     "Behance",
+     "https://www.behance.net/gallery/259197997/YANLISA-Crochet-Bag-Charms"
+    ]
+   ],
+   "looks": [
+    [
+     "img/yl-knit.webp",
+     {
+      "zh": "針織恐龍",
+      "en": "Crochet dino"
+     }
+    ]
+   ],
+   "series": 1,
+   "related": []
+  }
+ },
+ "decks": {
+  "ip": {
+   "zh": [
+    "ip-zh",
+    19
+   ],
+   "en": [
+    "ip-en",
+    19
+   ],
+   "t": {
+    "zh": "角色 IP 作品集",
+    "en": "Character IP portfolio"
+   }
+  },
+  "c3": {
+   "zh": [
+    "c3-zh",
+    11
+   ],
+   "en": [
+    "c3-en",
+    11
+   ],
+   "t": {
+    "zh": "YANYAN 3C 設計合作提案",
+    "en": "YANYAN 3C design-collaboration pitch"
+   }
+  },
+  "phonecase": {
+   "zh": [
+    "phonecase",
+    17
+   ],
+   "t": {
+    "zh": "YANYAN 手機殼作品集",
+    "en": "YANYAN phone-case portfolio"
+   }
+  },
+  "brand": {
+   "zh": [
+    "brand-zh",
+    35
+   ],
+   "en": [
+    "brand-en",
+    35
+   ],
+   "t": {
+    "zh": "品牌與高奢設計作品集",
+    "en": "Brand & luxury design portfolio"
+   },
+   "b": 1
+  },
+  "popmart": {
+   "zh": [
+    "popmart",
+    19
+   ],
+   "t": {
+    "zh": "泡泡瑪特品牌視覺手冊（量測重建版）",
+    "en": "POP MART brand visual manual (reconstruction study)"
+   },
+   "b": 1
+  },
+  "craft": {
+   "zh": [
+    "craft-en",
+    43
+   ],
+   "t": {
+    "zh": "工藝傳承設計概念（英文）",
+    "en": "Craft & Heritage Design Concepts"
+   },
+   "b": 1
+  },
+  "stroller": {
+   "zh": [
+    "stroller-zh",
+    13
+   ],
+   "en": [
+    "stroller-en",
+    13
+   ],
+   "t": {
+    "zh": "嬰兒車設計作品集",
+    "en": "Stroller design portfolio"
+   }
+  },
+  "yymanual": {
+   "zh": [
+    "yymanual",
+    14
+   ],
+   "t": {
+    "zh": "YANYAN 品牌視覺手冊",
+    "en": "YANYAN brand visual manual"
+   }
+  },
+  "musk": {
+   "zh": [
+    "musk",
+    12
+   ],
+   "t": {
+    "zh": "《馬斯克為什麼會成功？》研究報告",
+    "en": "Why did Musk succeed? Research report"
+   }
+  }
+ },
+ "catalogs": {
+  "c3": {
+   "file": "catalogs/yanyan-3c.html",
+   "t": {
+    "zh": "YANYAN 3C 配件型錄・50 款",
+    "en": "YANYAN 3C accessories catalog · 50 sets"
+   },
+   "img": "img/cat/c3-01.webp",
+   "n": 50
+  },
+  "robe": {
+   "file": "catalogs/yanyan-robe.html",
+   "t": {
+    "zh": "YANYAN 兒童睡袍型錄・50 款",
+    "en": "YANYAN kids' bathrobe catalog · 50 sets"
+   },
+   "img": "img/cat/robe-01.webp",
+   "n": 50
+  },
+  "bed": {
+   "file": "catalogs/yanyan-bedding.html",
+   "t": {
+    "zh": "YANYAN 兒童寢具型錄・7 款",
+    "en": "YANYAN kids' bedding catalog · 7 sets"
+   },
+   "img": "img/cat/bed-01.webp",
+   "n": 7
+  }
+ },
+ "dishes": [
+  {
+   "id": "r-ip",
+   "k": "red",
+   "t": "obj",
+   "img": "img/yy-office.webp",
+   "zh": "角色 IP 設計",
+   "en": "Character IP design",
+   "lead": {
+    "zh": "YANYAN、小三小姐、YANLISA 三位原創角色，從形象設定一路延伸到貼圖、周邊、3C 與包包掛件。",
+    "en": "Three original characters (YANYAN, Xiaosan, YANLISA), from character design through stickers, merch, 3C and bag charms."
+   },
+   "chars": [
+    "yanyan",
+    "xiaosan",
+    "yanlisa"
+   ],
+   "decks": [
+    "ip",
+    "yymanual"
+   ],
+   "status": {
+    "zh": "進行中",
+    "en": "Ongoing"
+   }
+  },
+  {
+   "id": "r-3c",
+   "k": "red",
+   "t": "board",
+   "img": "pages/c3-zh/01.webp",
+   "zh": "3C 配件設計合作",
+   "en": "3C accessory design collaboration",
+   "lead": {
+    "zh": "把角色 IP 帶進手機殼等 3C 配件的設計合作提案：我方提供設計與系列規劃，品牌方負責打樣、生產與銷售，以設計合作／共同開發方式進行。",
+    "en": "Bringing the characters into phone cases and other 3C accessories: I provide the design and series planning, the brand handles sampling, production and sales, as a design collaboration / co-development."
+   },
+   "prices": [
+    [
+     {
+      "zh": "合作方式",
+      "en": "Terms"
+     },
+     {
+      "zh": "洽談中",
+      "en": "By discussion"
+     }
+    ]
+   ],
+   "catalogs": [
+    "c3"
+   ],
+   "decks": [
+    "c3",
+    "phonecase"
+   ],
+   "status": {
+    "zh": "設計合作提案進行中",
+    "en": "Collaboration proposals in progress"
+   }
+  },
+  {
+   "id": "r-catalog",
+   "k": "red",
+   "t": "board",
+   "img": "img/cat/robe-01.webp",
+   "zh": "商品型錄設計",
+   "en": "Product catalog design",
+   "lead": {
+    "zh": "把一整條產品線做成可以互動的線上型錄：搜尋、篩選、放大看細節、加入採購選品單，還能匯出 CSV，買家直接拿去下單。",
+    "en": "Whole product lines as interactive online catalogs: search, filter, zoom into details, build a purchase shortlist and export it as CSV for ordering."
+   },
+   "catalogs": [
+    "c3",
+    "robe",
+    "bed"
+   ],
+   "decks": [
+    "phonecase"
+   ]
+  },
+  {
+   "id": "r-food",
+   "k": "red",
+   "t": "cloche",
+   "img": "img/full/fashion-10.webp",
+   "zh": "食物變日常用品設計",
+   "en": "Food-into-everyday-objects design",
+   "lead": {
+    "zh": "荷包蛋融化蓋在頭上做成厚底拖鞋、整碗拉麵連魚板滷蛋立體做成拖鞋、粉紅冰淇淋甜筒融化在鞋頭；物品本體功能不變，造型先讓人笑出來。",
+    "en": "A melting fried egg becomes a platform slipper, a whole bowl of ramen (fish cake and egg included) becomes a slipper, a pink ice-cream cone melts over a toe cap. The object still works; the shape makes you laugh first."
+   },
+   "images": [
+    "img/full/fashion-10.webp",
+    "img/full/fashion-15.webp",
+    "img/full/fashion-1.webp",
+    "img/full/fashion-16.webp",
+    "img/full/fashion-13.webp"
+   ]
+  },
+  {
+   "id": "r-brand",
+   "k": "red",
+   "t": "obj",
+   "img": "img/dish/gold-06.webp",
+   "b": 1,
+   "zh": "品牌與高奢概念設計",
+   "en": "Brand & luxury concept design",
+   "lead": {
+    "zh": "以國際精品與酒類品牌為題的禮盒、包裝與品牌視覺概念提案，以及品牌視覺手冊的量測重建研究。",
+    "en": "Gift-box, packaging and brand-visual concept proposals themed on international luxury and spirits brands, plus a measured reconstruction study of a brand manual."
+   },
+   "decks": [
+    "brand",
+    "popmart"
+   ]
+  },
+  {
+   "id": "r-craft",
+   "k": "red",
+   "t": "board",
+   "img": "img/full/shuangran.webp",
+   "b": 1,
+   "zh": "非遺工藝設計",
+   "en": "Craft & heritage design",
+   "lead": {
+    "zh": "把竹編、蠟染、刺繡等傳統工藝做進當代商品。《雙染織光》竹編蠟染燈禮盒，暖光主視覺。",
+    "en": "Traditional crafts such as bamboo weaving, batik and embroidery in contemporary products. Shuangran: a woven bamboo and batik lantern gift box."
+   },
+   "images": [
+    "img/full/shuangran.webp"
+   ],
+   "decks": [
+    "craft"
+   ]
+  },
+  {
+   "id": "r-stroller",
+   "k": "red",
+   "t": "obj",
+   "img": "img/dish/gold-07.webp",
+   "zh": "嬰兒車與母嬰設計",
+   "en": "Stroller & baby product design",
+   "lead": {
+    "zh": "模組化嬰兒座椅、收納結構與造型嬰兒車概念。",
+    "en": "Modular baby seats, storage structures and themed stroller concepts."
+   },
+   "decks": [
+    "stroller"
+   ]
+  },
+  {
+   "id": "r-goods",
+   "k": "red",
+   "t": "obj",
+   "img": "img/xs-chicken.webp",
+   "zh": "貼圖・紅包袋・印製商品",
+   "en": "Stickers, red envelopes & print-on-demand",
+   "lead": {
+    "zh": "LINE 貼圖、過年紅包袋與 POD 印製商品。",
+    "en": "LINE stickers, Lunar New Year red envelopes and print-on-demand goods."
+   },
+   "items": [
+    [
+     {
+      "zh": "LINE 貼圖",
+      "en": "LINE stickers"
+     },
+     {
+      "zh": "先定張數（8／16／24／32／40）再寫文案、去背黑白雙底檢查、打包 ZIP 交付；另有紅包袋過年＋日常貼圖 24 張。製作費 16 張 NT$1,000／32 張 NT$2,000",
+      "en": "Set the count (8/16/24/32/40), write the copy, check cut-outs on black and white, deliver as ZIP; plus a 24-sticker New Year and everyday set. 16 stickers NT$1,000 / 32 stickers NT$2,000"
+     }
+    ],
+    [
+     {
+      "zh": "紅包袋 6 款",
+      "en": "Red envelopes, set of 6"
+     },
+     {
+      "zh": "蝦皮一組 6 款 NT$199 試賣價；Ko-fi 個人版 US$4.99／商用版 US$14.99",
+      "en": "Shopee set of 6 NT$199 (trial price); Ko-fi personal US$4.99 / commercial US$14.99"
+     }
+    ],
+    [
+     {
+      "zh": "POD 印製商品",
+      "en": "Print-on-demand"
+     },
+     {
+      "zh": "Redbubble 福娃 26 件、厭世男友 102 件已上架",
+      "en": "On Redbubble: 26 Fuwa designs and 102 Weary Boyfriend designs"
+     }
+    ],
+    [
+     {
+      "zh": "動態賀卡／壁紙",
+      "en": "Animated cards & wallpapers"
+     },
+     {
+      "zh": "福娃動態賀卡（10 秒 9:16 直式）；YANYAN 珍珠版壁紙",
+      "en": "Fuwa animated greeting card (10 s, 9:16); YANYAN pearl wallpaper"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "y-books",
+   "k": "yellow",
+   "t": "cssbook",
+   "cover": "#f2c14e",
+   "zh": "雙語兒童繪本系列",
+   "en": "Bilingual picture-book series",
+   "lead": {
+    "zh": "200 多本兒童繪本，中英雙語創作（兩次創作，不是逐字翻譯）；小故事、大道理系列。給孩子的故事要簡單，道理要真。",
+    "en": "200+ children's picture books, written twice in Chinese and English rather than translated word for word. Small stories, big truths: simple stories, honest lessons."
+   },
+   "stats": [
+    [
+     "200+",
+     {
+      "zh": "本繪本",
+      "en": "books"
+     }
+    ],
+    [
+     "2",
+     {
+      "zh": "種語言",
+      "en": "languages"
+     }
+    ],
+    [
+     "3",
+     {
+      "zh": "個平台",
+      "en": "platforms"
+     }
+    ]
+   ],
+   "prices": [
+    [
+     {
+      "zh": "Pubu",
+      "en": "Pubu"
+     },
+     {
+      "zh": "NT$99",
+      "en": "NT$99"
+     }
+    ],
+    [
+     {
+      "zh": "Google Play 圖書",
+      "en": "Google Play Books"
+     },
+     {
+      "zh": "中文 NT$99、英文 US$5.99",
+      "en": "Chinese NT$99, English US$5.99"
+     }
+    ],
+    [
+     {
+      "zh": "Kobo",
+      "en": "Kobo"
+     },
+     {
+      "zh": "US$5.99",
+      "en": "US$5.99"
+     }
+    ],
+    [
+     {
+      "zh": "Ko-fi",
+      "en": "Ko-fi"
+     },
+     {
+      "zh": "US$4.99",
+      "en": "US$4.99"
+     }
+    ]
+   ],
+   "where": {
+    "zh": "Kobo、Google Play 圖書、Ko-fi、Pubu（在各平台商店內搜尋）",
+    "en": "Kobo, Google Play Books, Ko-fi, Pubu (search in each store)"
+   },
+   "links": [
+    [
+     "Gumroad · Jiang the Ginger",
+     "https://jiangtheginger.gumroad.com/"
+    ]
+   ],
+   "note": {
+    "zh": "繪本系列主角之一是原創角色「薑將江將」（Jiang the Ginger）。",
+    "en": "One of the series' heroes is the original character Jiang the Ginger."
+   }
+  },
+  {
+   "id": "y-novel",
+   "k": "yellow",
+   "t": "cssbook",
+   "cover": "#c0392b",
+   "zh": "小說",
+   "en": "Novels",
+   "lead": {
+    "zh": "《替嫁沖喜》40 章；《我的金手指是GPT》1–15 集。",
+    "en": "Ti Jia Chong Xi, 40 chapters; My Cheat Code Is GPT, episodes 1–15."
+   },
+   "status": {
+    "zh": "作品已完成",
+    "en": "Completed"
+   }
+  },
+  {
+   "id": "g-wealth",
+   "k": "green",
+   "t": "phone",
+   "img": "img/full/game-wealth.webp",
+   "zh": "養財神",
+   "en": "Raise a God of Wealth",
+   "lead": {
+    "zh": "財神主題小遊戲：養小財神從蛋到飛升、每日上香＋夜市小遊戲賺錢（金額皆虛擬）；可切中／英／日。",
+    "en": "A God of Wealth game: raise a baby god from egg to ascension, light incense daily and earn coins in night-market mini-games (all virtual money). Chinese, English and Japanese."
+   },
+   "prices": [
+    [
+     {
+      "zh": "價格",
+      "en": "Price"
+     },
+     {
+      "zh": "免費",
+      "en": "Free"
+     }
+    ]
+   ],
+   "where": {
+    "zh": "TapTap、GamePix（在各平台搜尋）",
+    "en": "TapTap, GamePix (search in each store)"
+   },
+   "status": {
+    "zh": "GamePix 已上架；各平台陸續上架中",
+    "en": "Live on GamePix; more platforms coming"
+   }
+  },
+  {
+   "id": "g-atlas",
+   "k": "green",
+   "t": "phone",
+   "img": "img/full/game-atlas.webp",
+   "zh": "天命圖鑑",
+   "en": "Tianming Atlas",
+   "lead": {
+    "zh": "為每個人量身生成的專屬圖鑑：完整生辰輸入、13 頁生圖、12 生肖通用靈獸，把一個人的故事做成一本可以翻、可以收藏的圖鑑。",
+    "en": "A personal atlas generated for each player: full birth details in, 13 illustrated pages out, with spirit beasts for all 12 zodiac signs. Your story as a book you can page through and keep."
+   },
+   "prices": [
+    [
+     {
+      "zh": "TapTap 付費版",
+      "en": "TapTap paid version"
+     },
+     {
+      "zh": "US$1.99",
+      "en": "US$1.99"
+     }
+    ]
+   ],
+   "where": {
+    "zh": "TapTap、GamePix（在各平台搜尋）",
+    "en": "TapTap, GamePix (search in each store)"
+   },
+   "status": {
+    "zh": "GamePix 已上架；各平台陸續上架中",
+    "en": "Live on GamePix; more platforms coming"
+   }
+  },
+  {
+   "id": "g-longevity",
+   "k": "green",
+   "t": "phone",
+   "img": "img/full/game-longevity.webp",
+   "zh": "壽命時光機",
+   "en": "Lifespan Time Machine",
+   "lead": {
+    "zh": "把人生剩下的時間換算成看得見的數字：時間走一格，提醒你一次——想做的事，現在就去做。",
+    "en": "Turns the time you have left into numbers you can see. Every tick is a reminder: do it now."
+   },
+   "prices": [
+    [
+     {
+      "zh": "價格",
+      "en": "Price"
+     },
+     {
+      "zh": "免費",
+      "en": "Free"
+     }
+    ]
+   ],
+   "where": {
+    "zh": "TapTap、GamePix（在各平台搜尋）",
+    "en": "TapTap, GamePix (search in each store)"
+   },
+   "status": {
+    "zh": "GamePix 已上架；各平台陸續上架中",
+    "en": "Live on GamePix; more platforms coming"
+   }
+  },
+  {
+   "id": "g-couple",
+   "k": "green",
+   "t": "phone",
+   "img": "img/full/game-couple.webp",
+   "zh": "CoupleNest",
+   "en": "CoupleNest",
+   "lead": {
+    "zh": "給兩個人一起經營的小窩：換裝、抱抱親親、紙條、送禮、小遊戲、桌面寵物，兩人連線同步；主打「把另一半養在桌面上」。",
+    "en": "A little nest for two: dress-up, hugs and kisses, notes, gifts, mini-games and a desktop pet, synced between both of you. Keep your other half on your desktop."
+   },
+   "prices": [
+    [
+     {
+      "zh": "itch.io",
+      "en": "itch.io"
+     },
+     {
+      "zh": "免費下載、隨意打賞",
+      "en": "Free, pay what you want"
+     }
+    ],
+    [
+     {
+      "zh": "Gumroad",
+      "en": "Gumroad"
+     },
+     {
+      "zh": "最低 US$2",
+      "en": "From US$2"
+     }
+    ],
+    [
+     {
+      "zh": "Ko-fi",
+      "en": "Ko-fi"
+     },
+     {
+      "zh": "US$2",
+      "en": "US$2"
+     }
+    ]
+   ],
+   "links": [
+    [
+     "itch.io",
+     "https://wulaolaomama.itch.io/couplenest"
+    ],
+    [
+     "Gumroad",
+     "https://jiangtheginger.gumroad.com/l/kjiyct"
+    ],
+    [
+     "Ko-fi",
+     "https://ko-fi.com/s/c617055382"
+    ]
+   ],
+   "status": {
+    "zh": "已公開上線",
+    "en": "Live"
+   }
+  },
+  {
+   "id": "b-ppt",
+   "k": "blue",
+   "t": "board",
+   "img": "pages/musk/01.webp",
+   "zh": "PPT 簡報製作",
+   "en": "Presentation design",
+   "lead": {
+    "zh": "長文件→提案簡報：先讀完來源→3 個設計方向樣張讓你選→選定做完整版→逐頁渲染親驗→交付 PPTX＋PDF；來源沒寫的數字不編造。",
+    "en": "Long documents into pitch decks: read the whole source, show 3 design-direction samples, build the chosen one in full, check every page rendered, deliver PPTX + PDF. No numbers that aren't in the source."
+   },
+   "decks": [
+    "musk",
+    "c3",
+    "brand",
+    "craft",
+    "popmart",
+    "yymanual"
+   ],
+   "images": [
+    "img/full/tea-01.webp",
+    "img/full/shihua-01.webp",
+    "img/full/liff-01.webp",
+    "img/full/her-01.webp"
+   ]
+  },
+  {
+   "id": "b-psd",
+   "k": "blue",
+   "t": "note",
+   "img": "img/full/psd-text.webp",
+   "zh": "AI 圖轉分層 PSD",
+   "en": "AI image to layered PSD",
+   "lead": {
+    "zh": "把一張 AI 生成圖拆成乾淨的分層 PSD：被遮住的部位補畫完整，交付印刷能用的檔案（CMYK／300dpi／出血），附逐層驗收。",
+    "en": "Splits one AI-generated image into a clean layered PSD: hidden areas repainted, print-ready file delivered (CMYK, 300 dpi, bleed), checked layer by layer."
+   },
+   "prices": [
+    [
+     {
+      "zh": "論件",
+      "en": "Per image"
+     },
+     {
+      "zh": "US$10／$25／$50",
+      "en": "US$10 / $25 / $50"
+     }
+    ],
+    [
+     {
+      "zh": "蝦皮",
+      "en": "Shopee"
+     },
+     {
+      "zh": "NT$350／790／1,490",
+      "en": "NT$350 / 790 / 1,490"
+     }
+    ]
+   ],
+   "links": [
+    [
+     "Fiverr",
+     "https://www.fiverr.com/laolaowu/convert-your-ai-art-into-a-fully-layered-psd-file"
+    ]
+   ],
+   "where": {
+    "zh": "Ko-fi、蝦皮、Freelancer 也已上架",
+    "en": "Also on Ko-fi, Shopee and Freelancer"
+   },
+   "label": "PSD"
+  },
+  {
+   "id": "b-psdsub",
+   "k": "blue",
+   "t": "note",
+   "label": "10/mo",
+   "zh": "PSD 包月訂閱",
+   "en": "Monthly PSD plan",
+   "lead": {
+    "zh": "每月 10 張 AI 圖轉分層 PSD，固定賣 AI 圖的賣家專用；交期 2 工作天、未用完不遞延、加購 NT$250／張（英 US$7）、不提供收據。",
+    "en": "10 AI-to-layered-PSD images a month, for sellers who sell AI art regularly. 2-working-day turnaround, unused images don't roll over, extra images NT$250 each (US$7), no receipts."
+   },
+   "prices": [
+    [
+     {
+      "zh": "中文",
+      "en": "Chinese plan"
+     },
+     {
+      "zh": "NT$2,000／月，首月試用 NT$1,500",
+      "en": "NT$2,000/month, first month NT$1,500"
+     }
+    ],
+    [
+     {
+      "zh": "英文",
+      "en": "English plan"
+     },
+     {
+      "zh": "US$69／月，首月試用 US$49",
+      "en": "US$69/month, first month US$49"
+     }
+    ],
+    [
+     {
+      "zh": "Fiverr",
+      "en": "Fiverr"
+     },
+     {
+      "zh": "Basic 試用 US$45／Standard US$65／月／Premium US$135／月（20 張，試用 US$90）",
+      "en": "Basic trial US$45 / Standard US$65/mo / Premium US$135/mo (20 images, trial US$90)"
+     }
+    ],
+    [
+     {
+      "zh": "Freelancer",
+      "en": "Freelancer"
+     },
+     {
+      "zh": "US$69／月，試用 US$49",
+      "en": "US$69/month, trial US$49"
+     }
+    ]
+   ],
+   "links": [
+    [
+     "Ko-fi",
+     "https://ko-fi.com/c/db48031672"
+    ],
+    [
+     "Freelancer",
+     "https://www.freelancer.com/service/photoshop/ai-art-to-layered-psd-monthly-images"
+    ],
+    [
+     "Fiverr",
+     "https://www.fiverr.com/laolaowu/convert-your-ai-art-into-layered-psd-files-monthly-plan"
+    ]
+   ]
+  },
+  {
+   "id": "b-skills",
+   "k": "blue",
+   "t": "note",
+   "label": "7 PACK",
+   "zh": "AI 工作流技能包合集",
+   "en": "AI workflow skill-pack bundle",
+   "lead": {
+    "zh": "把自己每天在用的工作流打包成技能包：裝在買家自己的 Muse 上，由買家的 Muse 帶著一步步做完——繪本、小說、宣傳片、貼圖拆解等，7 包一整套、只賣整套不賣單品。",
+    "en": "My everyday workflows packaged as skill packs that run on the buyer's own Muse and walk them through picture books, novels, promo videos, sticker breakdowns and more. 7 packs, sold only as a full set."
+   },
+   "prices": [
+    [
+     {
+      "zh": "英文",
+      "en": "English"
+     },
+     {
+      "zh": "US$25",
+      "en": "US$25"
+     }
+    ],
+    [
+     {
+      "zh": "中文",
+      "en": "Chinese"
+     },
+     {
+      "zh": "NT$350",
+      "en": "NT$350"
+     }
+    ]
+   ],
+   "links": [
+    [
+     "Ko-fi",
+     "https://ko-fi.com/s/a95a2163a6"
+    ],
+    [
+     "Gumroad",
+     "https://jiangtheginger.gumroad.com/l/ai-workflow-complete-bundle"
+    ]
+   ],
+   "where": {
+    "zh": "蝦皮中文版：Item 50322588980",
+    "en": "Shopee (Chinese): item 50322588980"
+   }
+  },
+  {
+   "id": "b-resume",
+   "k": "blue",
+   "t": "note",
+   "label": "7×",
+   "zh": "履歷審查評分",
+   "en": "Résumé review & scoring",
+   "lead": {
+    "zh": "七視角模擬審查＋加權評分＋JD 匹配＋15 節報告；只提供審查與修改建議，不含履歷代寫、代改；交付 1 個工作天。",
+    "en": "Seven simulated reviewer perspectives, weighted scoring, job-description matching and a 15-section report. Review and suggestions only, no rewriting. Delivered in 1 working day."
+   },
+   "prices": [
+    [
+     {
+      "zh": "台灣",
+      "en": "Taiwan"
+     },
+     {
+      "zh": "NT$300",
+      "en": "NT$300"
+     }
+    ],
+    [
+     {
+      "zh": "海外",
+      "en": "Overseas"
+     },
+     {
+      "zh": "US$35",
+      "en": "US$35"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b-commission",
+   "k": "blue",
+   "t": "note",
+   "label": "CUSTOM",
+   "zh": "設計與內容接案",
+   "en": "Design & content commissions",
+   "lead": {
+    "zh": "角色設計、商品圖設計、內容製作；只接能從頭到尾完整做完的案子。",
+    "en": "Character design, product imagery and content production. I only take projects I can finish end to end."
+   },
+   "prices": [
+    [
+     {
+      "zh": "15 秒圖卡宣傳片",
+      "en": "15-second promo video"
+     },
+     {
+      "zh": "NT$3,500",
+      "en": "NT$3,500"
+     }
+    ],
+    [
+     {
+      "zh": "LINE 貼圖",
+      "en": "LINE stickers"
+     },
+     {
+      "zh": "16 張 NT$1,000／32 張 NT$2,000",
+      "en": "16 for NT$1,000 / 32 for NT$2,000"
+     }
+    ],
+    [
+     {
+      "zh": "社群圖文包月",
+      "en": "Monthly social posts"
+     },
+     {
+      "zh": "每日一篇、30 篇 NT$15,000",
+      "en": "One a day, 30 posts NT$15,000"
+     }
+    ]
+   ],
+   "note": {
+    "zh": "只接 JPG／PNG 交付；需要開發票的案子不接。",
+    "en": "JPG/PNG deliverables only; no projects that require invoices."
+   }
+  },
+  {
+   "id": "b-report",
+   "k": "blue",
+   "t": "note",
+   "label": "V5.0",
+   "zh": "命盤報告",
+   "en": "Destiny chart report",
+   "lead": {
+    "zh": "命盤 V5.0：大白話講命格帶來什麼、今年注意什麼、什麼很旺、事業／感情／財運；專有名詞只出現在命盤表本體，且當頁附白話圖例。",
+    "en": "Destiny chart V5.0 in plain language: what your chart brings, what to watch this year, what's thriving, career, love and money. Technical terms appear only in the chart itself, with a plain-language key on the same page."
+   },
+   "status": {
+    "zh": "客製報告服務",
+    "en": "Custom report service"
+   }
+  }
+ ],
+ "brandNote": {
+  "zh": "僅為概念提案展示，非官方合作",
+  "en": "Concept proposal for display only — not an official collaboration"
+ }
+}

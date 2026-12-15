@@ -1,0 +1,912 @@
+[
+{
+"n": 1,
+"zh": "運動芭蕾針織解構第二彈",
+"en": "AVANT POP",
+"date": "12/06",
+"img": "img/yanlisa/g-01.webp",
+"solos": [
+"01 YANLISA AVANT POP 運動芭蕾第二彈 蝴蝶結拳擊短袍",
+"02 YANLISA AVANT POP 運動芭蕾第二彈 螺旋荷葉韻律體操",
+"03 YANLISA AVANT POP 運動芭蕾第二彈 交叉綁帶擊劍喇叭褲",
+"04 YANLISA AVANT POP 運動芭蕾第二彈 紫綠三層網球蛋糕裙"
+]
+},
+{
+"n": 2,
+"zh": "運動芭蕾針織解構VOL3",
+"en": "AVANT POP",
+"date": "12/06",
+"img": "img/yanlisa/g-02.webp",
+"solos": [
+"01 YANLISA AVANT POP 運動芭蕾VOL3 滑冰斜肩綁帶連身褲",
+"02 YANLISA AVANT POP 運動芭蕾VOL3 賽艇蝴蝶結雙層百褶裙",
+"03 YANLISA AVANT POP 運動芭蕾VOL3 啦啦隊螺旋波浪披肩",
+"04 YANLISA AVANT POP 運動芭蕾VOL3 芭蕾交叉綁帶條紋寬褲"
+]
+},
+{
+"n": 3,
+"zh": "運動芭蕾針織解構VOL4",
+"en": "AVANT POP",
+"date": "12/06",
+"img": "img/yanlisa/g-03.webp",
+"solos": [
+"01 YANLISA AVANT POP 運動芭蕾VOL4 排球護膝蝴蝶結連身衣",
+"02 YANLISA AVANT POP 運動芭蕾VOL4 高爾夫菱格螺旋荷葉裙",
+"03 YANLISA AVANT POP 運動芭蕾VOL4 藝術體操馬甲荷葉短褲",
+"04 YANLISA AVANT POP 運動芭蕾VOL4 田徑麻花外套芭蕾綁帶襪"
+]
+},
+{
+"n": 4,
+"zh": "70s迪斯可滑輪針織",
+"en": "DISCO ROLLER POP",
+"date": "12/06",
+"img": "img/yanlisa/g-04.webp",
+"solos": [
+"01 YANLISA DISCO ROLLER POP 大喇叭袖溜冰套裝",
+"02 YANLISA DISCO ROLLER POP 螺旋荷葉星形墨鏡",
+"03 YANLISA DISCO ROLLER POP 滾輪愛心馬甲百褶裙",
+"04 YANLISA DISCO ROLLER POP 霓虹寬肩夾克溜冰鞋"
+]
+},
+{
+"n": 5,
+"zh": "70s迪斯可滑輪針織",
+"en": "DISCO ROLLER POP VOL2",
+"date": "12/06",
+"img": "img/yanlisa/g-05.webp",
+"solos": [
+"01 YANLISA DISCO ROLLER POP VOL2 鏡球棋盤格斗篷",
+"02 YANLISA DISCO ROLLER POP VOL2 靈魂樂雙層荷葉心形墨鏡",
+"03 YANLISA DISCO ROLLER POP VOL2 交叉綁帶喇叭褲",
+"04 YANLISA DISCO ROLLER POP VOL2 高領泡泡袖格紋裙"
+]
+},
+{
+"n": 6,
+"zh": "復古滑雪俱樂部",
+"en": "RETRO SKI CLUB",
+"date": "12/06",
+"img": "img/yanlisa/g-06.webp",
+"solos": [
+"01 YANLISA RETRO SKI CLUB V字條紋滑雪連身衣",
+"02 YANLISA RETRO SKI CLUB 北歐螺旋荷葉滑雪裙",
+"03 YANLISA RETRO SKI CLUB 交叉綁帶雪地馬甲褲",
+"04 YANLISA RETRO SKI CLUB 棋盤格雪怪毛球雪靴"
+]
+},
+{
+"n": 7,
+"zh": "創新服裝版",
+"en": "RETRO SKI CLUB VOL2",
+"date": "12/07",
+"img": "img/yanlisa/g-07.webp",
+"solos": [
+"01 YANLISA RETRO SKI CLUB VOL2 巴拉克拉瓦連體吊帶褲",
+"02 YANLISA RETRO SKI CLUB VOL2 巨型麻花圍巾斜裁裙",
+"03 YANLISA RETRO SKI CLUB VOL2 膨脹格紋背心開衩褲",
+"04 YANLISA RETRO SKI CLUB VOL2 交領和風滑雪大衣"
+]
+},
+{
+"n": 8,
+"zh": "馬戲團高空特技",
+"en": "CIRCUS TRAPEZE",
+"date": "12/07",
+"img": "img/yanlisa/g-08.webp",
+"solos": [
+"01 YANLISA CIRCUS TRAPEZE 單袖垂墜燕尾連體衣",
+"02 YANLISA CIRCUS TRAPEZE 空中飛人燈籠蓬裙",
+"03 YANLISA CIRCUS TRAPEZE 走鋼索皺褶領百褶連身褲",
+"04 YANLISA CIRCUS TRAPEZE 馴獸師燕尾服馬褲"
+]
+},
+{
+"n": 9,
+"zh": "馬戲團高空特技",
+"en": "CIRCUS TRAPEZE VOL2",
+"date": "12/07",
+"img": "img/yanlisa/g-09.webp",
+"solos": [
+"01 YANLISA CIRCUS TRAPEZE VOL2 大帳篷傘裙斗篷",
+"02 YANLISA CIRCUS TRAPEZE VOL2 魔術師不對稱長裙大衣",
+"03 YANLISA CIRCUS TRAPEZE VOL2 空中飛環單肩吊帶球袖套",
+"04 YANLISA CIRCUS TRAPEZE VOL2 小丑棋盤格泡泡連體褲"
+]
+},
+{
+"n": 10,
+"zh": "海洋衝浪俱樂部",
+"en": "RETRO SURF CLUB",
+"date": "12/07",
+"img": "img/yanlisa/g-10.webp",
+"solos": [
+"01 YANLISA RETRO SURF CLUB 防寒衣連體短褲遮陽帽",
+"02 YANLISA RETRO SURF CLUB 救生員浴袍海灘短褲",
+"03 YANLISA RETRO SURF CLUB 扶桑花襯衫漁網闊腿褲",
+"04 YANLISA RETRO SURF CLUB 潛水吊帶褲短版罩衫"
+]
+},
+{
+"n": 11,
+"zh": "復古太空站",
+"en": "RETRO SPACE STATION",
+"date": "12/07",
+"img": "img/yanlisa/g-11.webp",
+"solos": [
+"01 YANLISA RETRO SPACE STATION 雙環領宇航連體服",
+"02 YANLISA RETRO SPACE STATION 土星軌道環洋裝",
+"03 YANLISA RETRO SPACE STATION 銀河闊腿工作服",
+"04 YANLISA RETRO SPACE STATION 太陽系不對稱斗篷長袍"
+]
+},
+{
+"n": 12,
+"zh": "復古太空站",
+"en": "RETRO SPACE STATION VOL2",
+"date": "12/07",
+"img": "img/yanlisa/g-12.webp",
+"solos": [
+"01 YANLISA RETRO SPACE STATION VOL2 月球車抽繩燈籠褲",
+"02 YANLISA RETRO SPACE STATION VOL2 流星雨斜裁流蘇披風",
+"03 YANLISA RETRO SPACE STATION VOL2 星際實驗室雙排扣風衣",
+"04 YANLISA RETRO SPACE STATION VOL2 黑洞螺旋高領洋裝"
+]
+},
+{
+"n": 13,
+"zh": "復古美式保齡球俱樂部",
+"en": "RETRO BOWLING CLUB",
+"date": "12/07",
+"img": "img/yanlisa/g-13.webp",
+"solos": [
+"01 SPLIT PANEL BOWLING JUMPSUIT",
+"02 PIN RIBBED BALLOON DRESS",
+"03 SCOREBOARD JACQUARD OVERALLS",
+"04 STRIPE LANE RAGLAN CARDIGAN"
+]
+},
+{
+"n": 14,
+"zh": "京都和風喫茶店",
+"en": "KYOTO KISSATEN",
+"date": "12/07",
+"img": "img/yanlisa/g-14.webp",
+"solos": [
+"01 WAFFLE APRON KIMONO DRESS",
+"02 PARFAIT TIERED PEPLUM SET",
+"03 SHOGI LACE CROCHET SHAWL",
+"04 MASTER VEST DOUBLE COAT"
+]
+},
+{
+"n": 15,
+"zh": "沙漠汽車旅館",
+"en": "DESERT MOTEL CLUB",
+"date": "12/07",
+"img": "img/yanlisa/g-15.webp",
+"solos": [
+"01 CABANA FRINGE BIKINI TOP",
+"02 NEON SIGN WESTERN BOLERO",
+"03 MOTEL KEYCHAIN RIBBED ROMPER",
+"04 POOL STRIPE TERRY ROBE COAT"
+]
+},
+{
+"n": 16,
+"zh": "復古黑膠唱片行",
+"en": "VINTAGE RECORD SHOP",
+"date": "12/07",
+"img": "img/yanlisa/g-16.webp",
+"solos": [
+"01 VINYL GROOVE SPIRAL KNIT",
+"02 SLEEVE POCKET MOD MINI",
+"03 TURNTABLE ARM WRAP TOP",
+"04 CASSETTE RIBBED VEST SUIT"
+]
+},
+{
+"n": 17,
+"zh": "午夜爵士酒廊",
+"en": "MIDNIGHT JAZZ LOUNGE",
+"date": "12/07",
+"img": "img/yanlisa/g-17.webp",
+"solos": [
+"01 SAXOPHONE KEY FRINGE GOWN",
+"02 VELVET LAPEL SMOKING SUIT",
+"03 PIANO KEY PLEATED PONCHO",
+"04 BASS CURVE CUTOUT JUMPSUIT"
+]
+},
+{
+"n": 18,
+"zh": "阿爾卑斯觀光列車",
+"en": "ALPINE TRAIN EXPRESS",
+"date": "12/07",
+"img": "img/yanlisa/g-18.webp",
+"solos": [
+"01 CONDUCTOR CAPE SLEEPER COAT",
+"02 PANORAMA RIBBED BERTH ROMPER",
+"03 DINING CAR TIERED SKIRT",
+"04 LUGGAGE TAG QUILTED ANORAK"
+]
+},
+{
+"n": 19,
+"zh": "復古電玩街機廳",
+"en": "NEON ARCADE CLUB",
+"date": "12/07",
+"img": "img/yanlisa/g-19.webp",
+"solos": [
+"01 PIXEL HEART BOMBER SET",
+"02 JOYSTICK SLEEVE CROP HOODIE",
+"03 TETRIS BLOCK PATCHWORK DRESS",
+"04 COIN SLOT UTILITY VEST"
+]
+},
+{
+"n": 20,
+"zh": "復古美式得來速",
+"en": "RETRO DINER DRIVE IN",
+"date": "12/07",
+"img": "img/yanlisa/g-20.webp",
+"solos": [
+"01 CARHOP COLLAR MINI SKORT",
+"02 JUKEBOX RIBBED CIRCLE DRESS",
+"03 CHECKERBOARD PIPED MECHANIC SUIT",
+"04 MILKSHAKE SWIRL CARDI WRAP"
+]
+},
+{
+"n": 21,
+"zh": "沙漠汽車旅館第二彈",
+"en": "DESERT MOTEL CLUB VOL2",
+"date": "12/07",
+"img": "img/yanlisa/g-21.webp",
+"solos": [
+"01 ROUTE 66 BIKER BOLERO",
+"02 CACTUS RIBBED TUNIC VEST",
+"03 SUNSET STRIPED PONCHO CAPE",
+"04 OASIS MESH CROCHET JUMPSUIT"
+]
+},
+{
+"n": 22,
+"zh": "沙漠甜品牛仔競技場",
+"en": "DESERT RODEO CLUB",
+"date": "12/07",
+"img": "img/yanlisa/g-22.webp",
+"solos": [
+"01 MERINGUE FRINGE WESTERN CHAPS",
+"02 PISTACHIO WHIPPED RUFFLE BUSTIER",
+"03 BUTTERSCOTCH YOKE PONCHO",
+"04 BLUEBERRY RIBBED RODEO OVERALLS"
+]
+},
+{
+"n": 23,
+"zh": "甜品運動跨界混搭",
+"en": "MASHUP DESSERT X SPORT",
+"date": "12/07",
+"img": "img/yanlisa/g-23.webp",
+"solos": [
+"01 WAFFLE CONE FENCING ARMOR",
+"02 DONUT PAD BOXING ROBE",
+"03 CROISSANT CATCHER BASEBALL SUIT",
+"04 MACARON QUIVER TENNIS SKORT"
+]
+},
+{
+"n": 24,
+"zh": "高定融合版",
+"en": "FUSION DESSERT X SPORT",
+"date": "12/07",
+"img": "img/yanlisa/g-24.webp",
+"solos": [
+"01 MILLE FEUILLE ARCHERY HARNESS",
+"02 CANNOLI TUBE SKI SLALOM SUIT",
+"03 GELATO SWIRL CYCLING BODYSUIT",
+"04 MOCHI PUFF JUDO KIMONO"
+]
+},
+{
+"n": 25,
+"zh": "中華工藝賽博機車",
+"en": "FUSION CRAFT X CYBER MOTO",
+"date": "12/07",
+"img": "img/yanlisa/g-25.webp",
+"solos": [
+"01 CLOISONNE MOTO EXOSKELETON",
+"02 PANCHANG KNOT HARNESS SUIT",
+"03 BAMBOO LATTICE AERO FAIRING",
+"04 CELADON CRACKLE DRIFT KIMONO"
+]
+},
+{
+"n": 26,
+"zh": "深海生物芭蕾高定",
+"en": "ABYSSAL SEA X BALLET COUTURE",
+"date": "12/07",
+"img": "img/yanlisa/g-26.webp",
+"solos": [
+"01 JELLYFISH BELL CORSET TUTU",
+"02 NAUTILUS SPIRAL POINTE UNITARD",
+"03 LIONFISH SPINE PLIE BOLERO",
+"04 ANEMONE FROND PAS DE DEUX COAT"
+]
+},
+{
+"n": 27,
+"zh": "蔬果食材怪獸",
+"en": "GARDEN PRODUCE MONSTERS",
+"date": "12/07",
+"img": "img/yanlisa/g-27.webp",
+"solos": [
+"01 RED ONION OWL",
+"02 GOLDEN CORN STEGOSAURUS",
+"03 GARLIC BULB GHOST CAT",
+"04 RADISH LEAF LOP BUNNY"
+]
+},
+{
+"n": 28,
+"zh": "海鮮食材怪獸",
+"en": "SEAFOOD SUSHI BEASTS",
+"date": "12/07",
+"img": "img/yanlisa/g-28.webp",
+"solos": [
+"01 PUFFERFISH ONIGIRI",
+"02 TAKO SASHIMI KRAKEN",
+"03 CRAB CLAW MAKI ROLL",
+"04 ABURI SALMON ANGLER"
+]
+},
+{
+"n": 29,
+"zh": "壽司動物怪獸",
+"en": "SUSHI ANIMAL MONSTERS",
+"date": "12/07",
+"img": "img/yanlisa/g-29.webp",
+"solos": [
+"01 OTORO TUNA SHIBA",
+"02 UNAGI GLAZED BULLDOG",
+"03 TEMPURA SQUID BAT",
+"04 IKURA GUNKAN PLATYPUS"
+]
+},
+{
+"n": 30,
+"zh": "烘焙乳品怪獸",
+"en": "BAKERY DAIRY CRITTERS",
+"date": "12/07",
+"img": "img/yanlisa/g-30.webp",
+"solos": [
+"01 CROISSANT PANGOLIN",
+"02 SWISS CHEESE SNAIL",
+"03 HONEYCOMB BUMBLE BEAR",
+"04 CINNAMON ROLL CHAMELEON"
+]
+},
+{
+"n": 31,
+"zh": "港式點心東方神獸",
+"en": "DIM SUM MYTHICAL BEASTS",
+"date": "12/07",
+"img": "img/yanlisa/g-31.webp",
+"solos": [
+"01 XIAOLONGBAO FOO LION",
+"02 EGG TART QILIN",
+"03 HAR GOW JADE DRAGON",
+"04 CHAR SIU BAO NINE TAIL FOX"
+]
+},
+{
+"n": 32,
+"zh": "港式點心東方神獸第二彈",
+"en": "DIM SUM MYTHICAL BEASTS VOL2",
+"date": "12/07",
+"img": "img/yanlisa/g-32.webp",
+"solos": [
+"01 SIU MAI PHOENIX",
+"02 MANGO POMELO WHITE TIGER",
+"03 LOTUS LEAF XUANWU TURTLE",
+"04 PINEAPPLE BUN PIXIU"
+]
+},
+{
+"n": 33,
+"zh": "熱帶水果怪獸",
+"en": "FRUIT TROPICAL MONSTERS",
+"date": "12/07",
+"img": "img/yanlisa/g-33.webp",
+"solos": [
+"01 DRAGONFRUIT WYVERN",
+"02 DURIAN ARMADILLO",
+"03 PINEAPPLE GRIFFIN",
+"04 LYCHEE YETI"
+]
+},
+{
+"n": 34,
+"zh": "台灣夜市食材神獸",
+"en": "TAIWAN NIGHT MARKET BEASTS",
+"date": "12/08",
+"img": "img/yanlisa/g-34.webp",
+"solos": [
+"01 BOBA TIGER SPIRIT",
+"02 BASIL CRISPY KAIJU",
+"03 MANGO ICE PEGASUS",
+"04 TARO BALL FORTUNE TOAD"
+]
+},
+{
+"n": 35,
+"zh": "奇幻菇類森林精靈",
+"en": "MUSHROOM FOREST CRITTERS",
+"date": "12/08",
+"img": "img/yanlisa/g-35.webp",
+"solos": [
+"01 AMANITA DEER FAUN",
+"02 MOREL CAP OWL SPRITE",
+"03 CHANTERELLE FRILL FOX",
+"04 BIOLUME CAP MOTH"
+]
+},
+{
+"n": 36,
+"zh": "奇幻菇類森林精靈第二彈",
+"en": "MUSHROOM FOREST CRITTERS VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-36.webp",
+"solos": [
+"01 ENOKI CLUSTER BUNNY",
+"02 SHIITAKE TORTOISE",
+"03 CORAL FUNGI HEDGEHOG",
+"04 LIONS MANE SLOTH"
+]
+},
+{
+"n": 37,
+"zh": "中式茶點靈獸",
+"en": "CHINESE TEA PASTRY SPIRITS",
+"date": "12/08",
+"img": "img/yanlisa/g-37.webp",
+"solos": [
+"01 MOONCAKE PIXIU",
+"02 MATCHA MOCHI CRANE",
+"03 OOLONG POT SPIRIT CAT",
+"04 TANGYUAN KOI DRAGON"
+]
+},
+{
+"n": 38,
+"zh": "礦物晶體太空怪獸",
+"en": "COSMIC MINERAL BEASTS",
+"date": "12/08",
+"img": "img/yanlisa/g-38.webp",
+"solos": [
+"01 AMETHYST GEODE ALIEN",
+"02 BISMUTH SPACE SLIME",
+"03 QUARTZ PRISM LIZARD",
+"04 PYRITE METEOR BEAST"
+]
+},
+{
+"n": 39,
+"zh": "深海珊瑚奇幻怪獸",
+"en": "ABYSSAL CORAL CRITTERS",
+"date": "12/08",
+"img": "img/yanlisa/g-39.webp",
+"solos": [
+"01 BRAIN CORAL SEA DRAGON",
+"02 ANEMONE CLOWN SPRITE",
+"03 STAGHORN AXOLOTL",
+"04 BARNACLE KRAKEN"
+]
+},
+{
+"n": 40,
+"zh": "渡邊直美誇張撞色版",
+"en": "ABYSSAL CORAL CRITTERS VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-40.webp",
+"solos": [
+"01 POM POM MANTIS SHRIMP",
+"02 DISCO FRILL SEADRAGON",
+"03 MEGA EAR DUMBO OCTOPUS",
+"04 POP LEOPARD PUFFER DIVA"
+]
+},
+{
+"n": 41,
+"zh": "渡邊直美誇張撞色版",
+"en": "ABYSSAL CORAL CRITTERS VOL3",
+"date": "12/08",
+"img": "img/yanlisa/g-41.webp",
+"solos": [
+"01 RUFFLE MANE LIONFISH",
+"02 AFRO BUBBLE SEA ANGEL",
+"03 GLAM STARFISH QUEEN",
+"04 CANDY NAUTILUS DIVA"
+]
+},
+{
+"n": 42,
+"zh": "迪斯可昆蟲女王",
+"en": "DISCO INSECT QUEENS",
+"date": "12/08",
+"img": "img/yanlisa/g-42.webp",
+"solos": [
+"01 PRISM VELVET MOTH",
+"02 DISCO SCARAB QUEEN",
+"03 POM POM BUMBLE DIVA",
+"04 RAINBOW MANTIS COUTURE"
+]
+},
+{
+"n": 43,
+"zh": "原宿浮誇甜品怪獸",
+"en": "HARAJUKU BAKERY DIVAS",
+"date": "12/08",
+"img": "img/yanlisa/g-43.webp",
+"solos": [
+"01 WHIPPED CREAM YETI CAKE",
+"02 WAFFLE GLAZE DRAGON",
+"03 DONUT EAR BUNNY DIVA",
+"04 MACARON FRILL AXOLOTL"
+]
+},
+{
+"n": 44,
+"zh": "原宿浮誇甜品怪獸第二彈",
+"en": "HARAJUKU BAKERY DIVAS VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-44.webp",
+"solos": [
+"01 PRETZEL HORN CHIHUAHUA",
+"02 CANNOLI PUFF POODLE",
+"03 CHURRO FRINGE ALPACA",
+"04 BERRY TARTE PEACOCK OWL"
+]
+},
+{
+"n": 45,
+"zh": "復古3C電子小怪獸",
+"en": "CYBER KAWAII GADGETS",
+"date": "12/08",
+"img": "img/yanlisa/g-45.webp",
+"solos": [
+"01 BOOMBOX EAR PUG DJ",
+"02 TAMAGOTCHI FROG",
+"03 CRT TV CAT HACKER",
+"04 FLOPPY DISK BAT DIVA"
+]
+},
+{
+"n": 46,
+"zh": "復古3C電子小怪獸第二彈",
+"en": "CYBER KAWAII GADGETS VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-46.webp",
+"solos": [
+"01 WALKMAN CUP RABBIT 隨身聽杯子兔",
+"02 GAMEBOY PIXEL DINO 掌機像素恐龍",
+"03 POLAROID SHUTTER OWL 拍立得快門貓頭鷹",
+"04 Y2K FLIP PHONE POODLE 千禧摺疊機貴賓狗"
+]
+},
+{
+"n": 47,
+"zh": "霓虹馬戲團怪獸",
+"en": "CARNIVAL CIRCUS BEASTS",
+"date": "12/08",
+"img": "img/yanlisa/g-47.webp",
+"solos": [
+"01 BIG TOP LION 馬戲帳篷獅",
+"02 CAROUSEL FROG 旋轉木馬跳跳蛙",
+"03 POPCORN ELEPHANT 爆米花大砲象",
+"04 JUGGLER BAT 雜耍星星蝙蝠"
+]
+},
+{
+"n": 48,
+"zh": "霓虹馬戲團怪獸第二彈",
+"en": "CARNIVAL CIRCUS BEASTS VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-48.webp",
+"solos": [
+"01 FERRIS PEACOCK 摩天輪孔雀",
+"02 COTTON CANDY POODLE 棉花糖貴賓犬",
+"03 RINGMASTER SEAL 馴獸師海豹",
+"04 TRAPEZE OCTOPUS 空中飛人章魚"
+]
+},
+{
+"n": 49,
+"zh": "復古美髮沙龍怪獸",
+"en": "RETRO BEAUTY SALON",
+"date": "12/08",
+"img": "img/yanlisa/g-49.webp",
+"solos": [
+"01 PERM CURLER POODLE 電棒捲髮捲貴賓",
+"02 DRYER DOME CAT 烘罩泡泡貓",
+"03 BARBER POLE LLAMA 旋轉燈條羊駝",
+"04 NAIL GLOSS FROG 指甲油亮晶晶蛙"
+]
+},
+{
+"n": 50,
+"zh": "復古美髮沙龍怪獸第二彈",
+"en": "RETRO BEAUTY SALON VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-50.webp",
+"solos": [
+"01 HAIRSPRAY RABBIT 定型噴霧長耳兔",
+"02 LIPSTICK BEAR 復古口紅熊",
+"03 COMB CHAMELEON 寬齒梳變色龍",
+"04 BUBBLE CAPYBARA 泡泡面膜水豚"
+]
+},
+{
+"n": 51,
+"zh": "深夜便利商店怪獸",
+"en": "CONVENIENCE STORE 24H",
+"date": "12/08",
+"img": "img/yanlisa/g-51.webp",
+"solos": [
+"01 ODEN SHIBA 關東煮柴犬",
+"02 ONIGIRI CAT 三角飯糰貓",
+"03 SLURPEE PENGUIN 思樂冰企鵝",
+"04 CUP NOODLE OCTOPUS 深夜泡麵章魚"
+]
+},
+{
+"n": 52,
+"zh": "深夜便利商店怪獸第二彈",
+"en": "CONVENIENCE STORE 24H VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-52.webp",
+"solos": [
+"01 TEA EGG CHICK 茶葉蛋小雞",
+"02 SOFT SERVE BUNNY 霜淇淋垂耳兔",
+"03 HOT DOG DACHSHUND 大亨堡臘腸狗",
+"04 BENTO PANDA 深夜便當熊貓"
+]
+},
+{
+"n": 53,
+"zh": "復古夾娃娃機怪獸",
+"en": "VINTAGE ARCADE PLUSH",
+"date": "12/08",
+"img": "img/yanlisa/g-53.webp",
+"solos": [
+"01 CLAW CRANE BEAR 巨爪機熊",
+"02 TOKEN SLOT FROG 投幣孔青蛙",
+"03 JOYSTICK SHIBA 搖桿球柴犬",
+"04 GACHAPON CAT 扭蛋機貓咪"
+]
+},
+{
+"n": 54,
+"zh": "復古夾娃娃機怪獸第二彈",
+"en": "VINTAGE ARCADE PLUSH VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-54.webp",
+"solos": [
+"01 PINBALL LION 彈珠檯獅子",
+"02 WHACK A MOLE HAMSTER 打地鼠倉鼠",
+"03 DANCE PAD RABBIT 跳舞機兔子",
+"04 TICKET OCTOPUS 彩票卷章魚"
+]
+},
+{
+"n": 55,
+"zh": "迪斯可溜冰場怪獸",
+"en": "DISCO ROLLER SKATE",
+"date": "12/08",
+"img": "img/yanlisa/g-55.webp",
+"solos": [
+"01 MIRROR BALL CAT 迪斯可球貓",
+"02 ROLLER BOOT SHIBA 雙排輪柴犬",
+"03 BOOMBOX FROG 復古收音機蛙",
+"04 DISCO FLAMINGO 爆炸頭紅鶴"
+]
+},
+{
+"n": 56,
+"zh": "迪斯可溜冰場怪獸第二彈",
+"en": "DISCO ROLLER SKATE VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-56.webp",
+"solos": [
+"01 VINYL PANDA 黑膠唱片熊貓",
+"02 CASSETTE POODLE 復古卡帶貴賓",
+"03 LAVA LAMP AXOLOTL 熔岩燈蠑螈",
+"04 DISCO STAR LLAMA 閃亮星星羊駝"
+]
+},
+{
+"n": 57,
+"zh": "復古投幣洗衣店怪獸",
+"en": "RETRO LAUNDROMAT",
+"date": "12/08",
+"img": "img/yanlisa/g-57.webp",
+"solos": [
+"01 SPIN CYCLE CAT 滾筒洗衣機貓",
+"02 SOAP SUDS POODLE 泡泡浴球貴賓",
+"03 CLOTHESPIN RABBIT 曬衣夾長耳兔",
+"04 SOFTENER BEAR 柔軟精小熊"
+]
+},
+{
+"n": 58,
+"zh": "復古投幣洗衣店怪獸第二彈",
+"en": "RETRO LAUNDROMAT VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-58.webp",
+"solos": [
+"01 STEAM IRON DUCK 蒸氣熨斗鴨",
+"02 SOCK PUPPET SHIBA 失蹤襪子柴犬",
+"03 COIN CHANGER FROG 兌幣機青蛙",
+"04 LAUNDRY CART CAPYBARA 滾輪推車水豚"
+]
+},
+{
+"n": 59,
+"zh": "復古電影院怪獸",
+"en": "RETRO MOVIE THEATER",
+"date": "12/08",
+"img": "img/yanlisa/g-59.webp",
+"solos": [
+"01 3D GLASSES CAT 3D眼鏡霓虹貓",
+"02 FILM REEL BAT 膠捲底片蝙蝠",
+"03 CLAPPERBOARD FROG 場記打板青蛙",
+"04 VELVET SEAT POODLE 紅絨座椅貴賓"
+]
+},
+{
+"n": 60,
+"zh": "復古電影院怪獸第二彈",
+"en": "RETRO MOVIE THEATER VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-60.webp",
+"solos": [
+"01 PROJECTOR OWL 放映機鏡頭貓頭鷹",
+"02 SODA FOUNTAIN SHIBA 冰汽水可樂柴犬",
+"03 TICKET BOOTH BEAR 售票亭小熊",
+"04 CARAMEL CORN BUNNY 焦糖爆米花兔"
+]
+},
+{
+"n": 61,
+"zh": "復古保齡球館怪獸",
+"en": "RETRO BOWLING ALLEY",
+"date": "12/08",
+"img": "img/yanlisa/g-61.webp",
+"solos": [
+"01 STRIKE PIN PENGUIN 保齡球瓶企鵝",
+"02 COSMIC BALL BEAR 星空保齡球熊",
+"03 BOWLING SHOE SHIBA 撞色球鞋柴犬",
+"04 SCOREBOARD CAT 霓虹計分板貓"
+]
+},
+{
+"n": 62,
+"zh": "熱帶水果酒吧怪獸",
+"en": "TROPICAL TIKI BAR",
+"date": "12/08",
+"img": "img/yanlisa/g-62.webp",
+"solos": [
+"01 PINEAPPLE TIKI LION 鳳梨提基獅",
+"02 COCONUT RUM CRAB 椰子調酒蟹",
+"03 HIBISCUS FLAMINGO 扶桑花雞尾酒紅鶴",
+"04 WATERMELON FROG 西瓜冰沙青蛙"
+]
+},
+{
+"n": 63,
+"zh": "復古花店植物怪獸",
+"en": "KITSCHY FLOWER SHOP",
+"date": "12/08",
+"img": "img/yanlisa/g-63.webp",
+"solos": [
+"01 SUNFLOWER LION 向日葵盆栽獅",
+"02 CACTUS HEDGEHOG 開花仙人掌刺蝟",
+"03 FLYTRAP DINO 捕蠅草小恐龍",
+"04 WATERING CAN ELEPHANT 灑水壺大象"
+]
+},
+{
+"n": 64,
+"zh": "復古花店植物怪獸第二彈",
+"en": "KITSCHY FLOWER SHOP VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-64.webp",
+"solos": [
+"01 TULIP BUNNY 鬱金香花束兔",
+"02 BONSAI POODLE 盆栽雲朵貴賓",
+"03 BEEHIVE BEAR 蜂巢花蜜小熊",
+"04 LADYBUG FROG 瓢蟲雛菊青蛙"
+]
+},
+{
+"n": 65,
+"zh": "復古郵局信差怪獸",
+"en": "RETRO POST OFFICE",
+"date": "12/08",
+"img": "img/yanlisa/g-65.webp",
+"solos": [
+"01 AIRMAIL PIGEON 航空信鴿",
+"02 MAILBOX BEAR 圓筒郵筒熊",
+"03 STAMP CAT 鋸齒郵票貓",
+"04 PARCEL SHIBA 牛皮紙包裹柴犬"
+]
+},
+{
+"n": 66,
+"zh": "復古郵局信差怪獸第二彈",
+"en": "RETRO POST OFFICE VOL2",
+"date": "12/08",
+"img": "img/yanlisa/g-66.webp",
+"solos": [
+"01 WAX SEAL OWL 火漆封蠟貓頭鷹",
+"02 COURIER DACHSHUND 郵差機車臘腸狗",
+"03 POSTCARD FLAMINGO 觀光明信片紅鶴",
+"04 BUBBLE WRAP AXOLOTL 氣泡紙蠑螈"
+]
+},
+{
+"n": 67,
+"zh": "復古郵局信差怪獸第三彈",
+"en": "RETRO POST OFFICE VOL3",
+"date": "12/08",
+"img": "img/yanlisa/g-67.webp",
+"solos": [
+"01 INK STAMP HEDGEHOG 郵戳印章刺蝟",
+"02 TELEGRAPH BAT 電報莫爾斯蝙蝠",
+"03 POSTAL SCALE TURTLE 磅秤烏龜",
+"04 SATCHEL CAPYBARA 郵差皮革包水豚"
+]
+},
+{
+"n": 68,
+"zh": "超市零食貨架怪獸",
+"en": "SUPERMARKET SNACK AISLE",
+"date": "12/09",
+"img": "img/yanlisa/g-68.webp",
+"solos": [
+"01 POTATO CHIP SHIBA 洋芋片柴犬",
+"02 GUMMY BEAR BEAR 小熊軟糖熊",
+"03 PRETZEL POODLE 蝴蝶餅貴賓犬",
+"04 COOKIE TIN CAT 鐵盒餅乾貓"
+]
+},
+{
+"n": 69,
+"zh": "超市零食貨架怪獸第二彈",
+"en": "SUPERMARKET SNACK AISLE VOL2",
+"date": "12/09",
+"img": "img/yanlisa/g-69.webp",
+"solos": [
+"05 POPCORN ALPACA 爆米花羊駝",
+"06 BUBBLE TEA BUNNY 珍珠奶茶兔",
+"07 RAMEN CUP FROG 杯麵青蛙",
+"08 POPSICLE PENGUIN 彩虹冰棒企鵝"
+]
+},
+{
+"n": 70,
+"zh": "超市零食貨架怪獸第三彈",
+"en": "SUPERMARKET SNACK AISLE VOL3",
+"date": "12/09",
+"img": "img/yanlisa/g-70.webp",
+"solos": [
+"09 DONUT PIGGY 草莓甜甜圈豬",
+"10 SODA CAN CAPYBARA 氣泡汽水罐水豚",
+"11 WAFFLE CONE DUCKLING 脆皮甜筒小鴨",
+"12 CHEETO PUFF HAMSTER 起司條倉鼠"
+]
+}
+]
