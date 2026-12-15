@@ -208,37 +208,49 @@ html:not(.en) .bar-head h2{font:900 clamp(30px,3.4vw,50px)/1.15 "Noto Serif TC",
 .clerk img{width:100%;display:block;filter:drop-shadow(0 12px 16px #000a)}
 .bubble{position:absolute;right:78%;top:-4px;background:#fbf3e4;color:#22160d;border-radius:16px 16px 4px 16px;padding:8px 14px;font:700 15px "Noto Sans TC",Archivo;width:max-content;max-width:15em;z-index:4;box-shadow:0 8px 20px #0008}
 .bubble.swap{animation:sw .4s var(--ease)}
-.rooms{position:relative;z-index:3;max-width:1300px;margin:0 auto;padding:20px clamp(16px,4vw,40px) 10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,26px)}
-.room{display:block;text-decoration:none;color:inherit;--o:0}
-.room .sign{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;border:1px solid var(--gold);border-bottom:0;background:linear-gradient(#17120f,#0e0b0a)}
-.room .sign .n{font:600 11px var(--mono);letter-spacing:.18em;color:var(--gold)}
-.room .sign .occ{font:700 10px var(--mono);letter-spacing:.14em;color:#3a2e28;border:1px solid #3a2e28;padding:3px 7px;border-radius:2px;transition:all .3s}
-.room:hover .sign .occ,.room:focus-visible .sign .occ{color:#fff;border-color:var(--rc);background:var(--rc);box-shadow:0 0 14px var(--rc)}
-.booth{position:relative;height:clamp(360px,32vw,470px);overflow:hidden;border:1px solid var(--gold);outline:6px solid #050405;outline-offset:0;background:radial-gradient(60% 45% at 50% 30%,color-mix(in srgb,var(--rc) 28%,#0000),#0000 70%),linear-gradient(#211a19,#141011 72%,#2b2120 72%,#1a1414)}
-.booth::after{content:"";position:absolute;left:0;right:0;bottom:0;height:28%;background:radial-gradient(50% 40% at 50% 30%,#ffffff1c,#0000 70%);pointer-events:none}
-.mirror{position:absolute;left:50%;top:9%;translate:-50% 0;width:66%;height:56%;padding:11px;border-radius:3px;background:radial-gradient(circle,#fff8dc 0 2.5px,#f5c46a88 3.5px,#0000 6px) 0 0/20px 20px,#16100e;box-shadow:0 0 0 1px #4a3a2a,0 0 40px #f5c46a22}
-.mirror>div{position:relative;width:100%;height:100%;background:linear-gradient(115deg,#3b3a40,#23222a 40%,#4a4952 55%,#24232a);overflow:hidden;box-shadow:inset 0 0 0 1px #000}
-.mirror>div::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#0000 30%,#ffffff18 45%,#0000 52%)}
-.pin{position:absolute;width:44%;background:#f6f1e6;padding:4px 4px 12px;box-shadow:0 6px 10px #000a;transition:transform .5s var(--ease)}
-.pin img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#1a1414}
-.pin.t{aspect-ratio:auto}.pin.t span{display:grid;place-items:center;aspect-ratio:1;background:#1a1414;color:#f3e6cf;font:900 13px/1.25 "Noto Serif TC",serif;text-align:center;padding:6px}
-.pin:nth-child(1){left:5%;top:7%;rotate:-6deg}.pin:nth-child(2){right:5%;top:12%;rotate:5deg}.pin:nth-child(3){left:30%;top:46%;rotate:-2deg;width:40%}
-.room:hover .pin:nth-child(1){transform:translate(-4px,-4px) rotate(-3deg)}.room:hover .pin:nth-child(2){transform:translate(4px,-4px) rotate(3deg)}
-.who{position:absolute;left:50%;bottom:5%;translate:-50% 0;height:60%;width:auto;max-width:88%;object-fit:contain;filter:drop-shadow(0 14px 14px #000c);transition:transform .6s var(--ease);z-index:2}
-.room:hover .who{transform:translateY(-8px) rotate(-2deg) scale(1.03)}
-.crail{position:absolute;left:0;right:0;top:0;height:8px;background:var(--brass);z-index:4;box-shadow:0 3px 6px #000a}
-.curtain{position:absolute;top:4px;bottom:0;width:25%;z-index:3;transition:width .7s var(--ease);background:linear-gradient(#0000 70%,#0007),repeating-linear-gradient(90deg,#4a0a10 0,#7d141c 9px,#a51f28 13px,#6e1119 18px,#4a0a10 24px);box-shadow:0 0 24px #000c}
-.curtain::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:radial-gradient(circle at 12px 5px,#e9cd83 0 3px,#0000 4px) 0 0/24px 10px}
-.curtain.l{left:0}.curtain.r{right:0}
-.room:hover .curtain,.room:focus-visible .curtain{width:8%}
-.room .cap{padding:14px 2px 0}
-.room .cap .t{display:flex;align-items:baseline;gap:10px}
-.room .cap b{font:900 clamp(22px,2vw,28px)/1.1 "Noto Serif TC",var(--serif);color:#fff6e8}
-.room .cap i{width:24px;height:3px;background:var(--rc);flex:none;align-self:center;font-style:normal}
-.room .cap em{display:block;font:700 14px "Noto Serif TC",serif;font-style:normal;color:#c9b292;margin:6px 0 8px}
-.room .cap small{display:block;color:#9c8b76;font-size:13px;line-height:1.55}
-.room .cap .go{display:inline-flex;margin-top:12px;font:700 12px var(--mono);letter-spacing:.12em;color:#fff6e8;border-bottom:1px solid var(--rc);padding-bottom:3px}
-.room:focus-visible{outline:2px solid #fff6e8;outline-offset:8px}
+.cats{position:relative;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0 16px 8px}
+.cats button{display:inline-flex;align-items:center;gap:10px;border:1px solid #ffffff2a;background:#0d0b0c;color:#e8ddd0;border-radius:999px;padding:9px 16px;font:700 14px "Noto Sans TC",Archivo;cursor:pointer;transition:all .3s}
+.cats button i{width:22px;height:8px;border-radius:50%;background:var(--rc)}
+.cats button[aria-pressed=true]{border-color:var(--rc);background:color-mix(in srgb,var(--rc) 22%,#0d0b0c);color:#fff;box-shadow:0 0 22px color-mix(in srgb,var(--rc) 40%,#0000)}
+.stage{position:relative;height:clamp(480px,48vw,680px);overflow:hidden;touch-action:pan-y;user-select:none;cursor:grab;outline:none}
+.stage:active{cursor:grabbing}
+.stage:focus-visible{box-shadow:inset 0 0 0 2px #fff6e855}
+.backdrop{position:absolute;inset:0;background:radial-gradient(40% 55% at 50% 38%,#ffffff1f,#0000 70%),radial-gradient(70% 60% at 50% 100%,#000,#0000 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='90'%3E%3Ctext x='10' y='34' font-family='Georgia,serif' font-style='italic' font-weight='900' font-size='22' fill='%23ffffff' fill-opacity='.028'%3Ekaka wu%3C/text%3E%3Ctext x='100' y='78' font-family='monospace' font-size='11' letter-spacing='3' fill='%23ffffff' fill-opacity='.022'%3ESTUDIO%3C/text%3E%3C/svg%3E") 0 0/180px 90px,#0b0a0b}
+.disc-base,.disc-wrap{position:absolute;left:0;top:0;border-radius:50%;translate:-50% -50%}
+.disc-base{background:linear-gradient(#1c1a1d,#060506);box-shadow:0 40px 60px -10px #000,0 0 0 1px #ffffff14}
+.disc{width:100%;height:100%;border-radius:50%;padding:2.2%;background:var(--cg);box-shadow:0 0 50px #ffffff10}
+.disc-in{width:100%;height:100%;border-radius:50%;background:repeating-conic-gradient(from var(--tk0,0deg),#ffffff22 0 .35deg,#0000 .35deg var(--tk,17deg)),radial-gradient(circle,#1d1b1f 0 40%,#121014 41% 70%,#19171b 71%);box-shadow:inset 0 0 0 2px #00000088,inset 0 0 60px #000}
+.star{position:absolute;left:0;top:0;width:auto;pointer-events:none;translate:-50% -100%;filter:drop-shadow(0 18px 18px #000c);transition:opacity .35s,transform .5s var(--ease);z-index:100}
+.star.swap{opacity:0;transform:translateY(16px) scale(.96)}
+.ring{position:absolute;inset:0}
+.pc{position:absolute;left:0;top:0;width:var(--cw);padding:7px 7px 0;background:#f6f1e7;border:0;cursor:pointer;transform-origin:50% 100%;box-shadow:0 18px 26px -10px #000;font:inherit;color:#1b1517;will-change:transform}
+.pc .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:radial-gradient(80% 80% at 50% 35%,color-mix(in srgb,var(--rc) 30%,#1c1718),#0e0c0d);display:grid;place-items:center}
+.pc .im img{max-width:90%;max-height:90%;object-fit:contain;pointer-events:none}
+.pc .im img.flat{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:cover}
+.pc .cover{inset:8px;gap:6px;padding:6px}.pc .cover .k{display:none}.pc .cover b,.pc .cover b.zh{font-size:calc(var(--cw)*.11)}
+.pc .lb2{display:flex;align-items:center;gap:6px;padding:7px 2px 8px;font:800 calc(var(--cw)*.072)/1.25 "Noto Sans TC",Archivo;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc .lb2 i{flex:none;width:calc(var(--cw)*.09);height:4px;background:var(--rc)}
+.pc .lb2 span{overflow:hidden;text-overflow:ellipsis}
+.pc .cpb{position:absolute;right:6px;top:6px;background:#0d0a09cc;color:#f3e9da;font:600 9px var(--mono);padding:3px 6px;border-radius:99px}
+.pc.on{box-shadow:0 0 0 3px var(--rc),0 26px 40px -10px #000}
+.pflash{position:absolute;inset:0;background:radial-gradient(40% 50% at 50% 60%,#fff,#fff0 70%);opacity:0;pointer-events:none;z-index:300}
+.pflash.go{animation:pfl .5s ease-out}
+@keyframes pfl{0%{opacity:.85}100%{opacity:0}}
+.spin{position:absolute;top:50%;z-index:310;width:50px;height:50px;border-radius:50%;border:1px solid #ffffff44;background:#0d0b0ccc;color:#fff;font-size:18px;cursor:pointer;translate:0 -50%}
+.spin.l{left:clamp(10px,3vw,40px)}.spin.r{right:clamp(10px,3vw,40px)}
+.drag-hint{position:absolute;left:50%;bottom:12px;translate:-50% 0;z-index:310;font-size:10px;letter-spacing:.2em;color:#8f867e}
+.pinfo{position:relative;z-index:5;max-width:1000px;margin:8px auto 0;padding:22px clamp(16px,4vw,32px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 30px;align-items:end;border-top:1px solid #ffffff1a;border-bottom:1px solid #ffffff1a}
+.pinfo .meta{font:600 11px var(--mono);letter-spacing:.16em;color:#9c8b76;display:flex;gap:10px;align-items:center}
+.pinfo .meta i{width:22px;height:3px;background:var(--rc)}
+.pinfo h3{margin:8px 0 8px;font:900 clamp(24px,2.6vw,34px)/1.2 "Noto Serif TC",var(--serif);color:#fff6e8}
+.pinfo p{margin:0;color:#c9bdb0;font-size:15px;line-height:1.6;max-width:40em}
+.pinfo .side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.pinfo .pr{font:800 clamp(18px,1.8vw,22px) var(--mono);color:#fff6e8}
+.pinfo .acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.pinfo .btn{border-color:#ffffff55}
+.pinfo .btn.fill{background:var(--rc);border-color:var(--rc);color:#fff}
+.pinfo .all{font:700 12px var(--mono);letter-spacing:.1em;color:#e8ddd0;text-decoration:none;border-bottom:1px solid var(--rc)}
+@media(max-width:700px){.stage{height:460px}.pinfo{grid-template-columns:1fr}.pinfo .side{align-items:flex-start}.pinfo .acts{justify-content:flex-start}.spin{top:auto;bottom:6px;translate:0 0;width:42px;height:42px}.drag-hint{bottom:20px}.cats button{padding:8px 12px;font-size:13px}}
 /* lookbook page */
 .lb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);max-width:1240px;margin:0 auto}
 .lb{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#141112;border:1px solid #ffffff14;transition:transform .4s var(--ease),border-color .3s}
@@ -265,8 +277,8 @@ html:not(.en) .bar-head h2{font:900 clamp(30px,3.4vw,50px)/1.15 "Noto Serif TC",
 .rnav a:hover{border-color:var(--rc)}
 .rnav img{height:56px;width:auto}
 .rnav b{font:900 18px "Noto Serif TC",serif;display:block}.rnav small{color:#9c8b76;font:600 11px var(--mono);letter-spacing:.12em}
-@media(max-width:1000px){.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}.lb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.booth{height:300px}.curtain{width:15%}.room .cap small{display:none}.lb-grid,.rnav{grid-template-columns:1fr}.room .sign .occ{display:none}}
+@media(max-width:1000px){.lb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.lb-grid,.rnav{grid-template-columns:1fr}}
 .tray{position:relative;z-index:3;max-width:1240px;margin:22px auto 0;padding:0 clamp(16px,4vw,40px)}
 .tray-in{background:linear-gradient(#1c1311,#120c0b);border:3px solid #a9814a;border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;box-shadow:inset 0 0 0 1px #0008,0 18px 30px -12px #000}
 .tray h3{margin:0 0 8px;font:900 22px "Noto Serif TC",var(--serif);color:#fff4e2}
@@ -286,19 +298,29 @@ html:not(.en) .bar-head h2{font:900 clamp(30px,3.4vw,50px)/1.15 "Noto Serif TC",
 .pcard .dis{background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:6px 10px;border-radius:6px;align-self:flex-start}
 @media(max-width:860px){.lamps{display:none}.bar-head{grid-template-columns:1fr;padding-bottom:20px}.clerk{display:none}.tray-in{grid-template-columns:1fr}}
 </style>
-<section class="bar-sec" id="bar" aria-label="Fitting rooms">
+<section class="bar-sec" id="bar" aria-label="Photo call">
  <div class="bar-head">
   <div>
-   <span class="mono"><span class="zh">後台・FITTING ROOMS</span><span class="en">BACKSTAGE · FITTING ROOMS</span></span>
-   <h2><span class="zh">秀散場了，<br>來後台試穿。</span><span class="en">The show's over.<br>Come try things on.</span></h2>
-   <p><span class="zh">四間試衣間，對應我的四種身份。拉開簾子進去，看那一間的全部作品；喜歡的加進試穿清單，最後一起寄給我。</span><span class="en">Four fitting rooms for my four roles. Step through the curtain to see everything in that room, add what you like to your fitting list, then send it to me.</span></p>
+   <span class="mono"><span class="zh">秀後拍照區・PHOTO CALL</span><span class="en">AFTER THE SHOW · PHOTO CALL</span></span>
+   <h2><span class="zh">轉一圈，<br>看看我還會什麼。</span><span class="en">Give it a spin.<br>See what else I do.</span></h2>
+   <p><span class="zh">轉台上站著我的所有作品，四種顏色對應四種身份。拖曳或滑動轉台，轉到正面的作品會被閃光燈拍下來；點它看完整內容，喜歡就加進清單。</span><span class="en">Every piece of my work stands on the turntable, in four colours for my four roles. Drag or swipe to spin it; whatever reaches the front gets the flash. Tap it for the full work, and add what you like to your list.</span></p>
   </div>
-  <div class="clerk"><div class="bubble" id="bubble" aria-live="polite"></div><img src="img/xs-chicken.webp" alt=""></div>
  </div>
- <div class="rooms" id="wall"></div>
+ <div class="cats" id="cats" role="group" aria-label="Sections"></div>
+ <div class="stage" id="stage" tabindex="0" aria-roledescription="carousel" aria-label="Rotating photo call">
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="disc-base" id="discbase" aria-hidden="true"></div>
+  <div class="disc-wrap" id="discwrap" aria-hidden="true"><div class="disc" id="disc"><div class="disc-in"></div></div></div>
+  <img class="star" id="star" alt="" draggable="false">
+  <div class="ring" id="wall"></div>
+  <div class="pflash" id="pflash" aria-hidden="true"></div>
+  <button class="spin l" id="sprev" type="button" aria-label="Previous">←</button><button class="spin r" id="snext" type="button" aria-label="Next">→</button>
+  <span class="drag-hint mono" aria-hidden="true"><span class="zh">← 拖曳轉動 →</span><span class="en">← DRAG TO SPIN →</span></span>
+ </div>
+ <div class="pinfo" id="pinfo" aria-live="polite"></div>
  <div class="tray">
   <div class="tray-in">
-   <div><h3><span class="zh">你的試穿清單</span><span class="en">Your fitting list</span></h3><div class="stack" id="stack"></div><div class="sum" id="sum"></div></div>
+   <div><h3><span class="zh">你的清單</span><span class="en">Your list</span></h3><div class="stack" id="stack"></div><div class="sum" id="sum"></div></div>
    <div class="checkout"><button class="btn fill" id="pay" type="button"><span class="zh">送出洽詢</span><span class="en">Send inquiry</span></button><button class="btn" id="clear" type="button"><span class="zh">清空</span><span class="en">Clear</span></button></div>
   </div>
   <div class="receipt" id="receipt"></div>
