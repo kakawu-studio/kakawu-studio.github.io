@@ -92,52 +92,47 @@ lift.addEventListener('click', e => { if (e.target===lift) lift.close(); });
 /* ---------- sushi bar ---------- */
 const DISH = (()=>{ const g={}; D.dishes.forEach(d=>(g[d.k]=g[d.k]||[]).push(d)); const o=[], ks=['red','blue','green','red','yellow','blue']; let n=0; while(o.length<D.dishes.length){ const k=ks[n++%ks.length]; if(g[k]&&g[k].length) o.push(g[k].shift()); } return o; })(), byId = Object.fromEntries(DISH.map(d=>[d.id,d]));
 const KINDS = ['red','yellow','green','blue'];
-$('#tags').innerHTML = KINDS.map(k => { const K = D.kinds[k]; return `<button class="ftag" data-k="${k}" aria-pressed="true"><span class="chip" style="background:${KC[k]};border-radius:50%"></span><b>${TL(K.plate)}</b><small>${TL(K.name)}</small><em>${TL(K.motto)}</em></button>`; }).join('');
-const food = d => {
-  if (d.t==='obj') return `<span class="food obj"><img src="${esc(d.img)}" alt="" draggable="false"></span>`;
-  if (d.t==='cloche') return `<span class="food cloche"><span>${T('主廚推薦','Chef’s pick')}</span></span>`;
-  if (d.t==='cssbook') return `<span class="food cssbook" style="--cv:${esc(d.cover||'#c0392b')}">${esc(isEN()?d.en:d.zh)}</span>`;
-  if (d.t==='note') return `<span class="food note">${esc(d.label||'')}</span>`;
-  return `<span class="food ${d.t}"><img src="${esc(d.img)}" alt="" draggable="false" loading="lazy"></span>`; };
-const platesEl = $('#plates');
-function renderDishes(){ platesEl.innerHTML = DISH.map((d,i) => `<button class="dish ${d.k}" data-i="${i}" aria-label="${esc(d.en)}"><span class="sh"></span><span class="pl"></span>${food(d)}${d.b?`<span class="bd">${T('概念提案','CONCEPT')}</span>`:''}</button>`).join(''); pEls = [...platesEl.children]; psize(); applyDim(); }
-let pEls = [];
-const active = {red:true,yellow:true,green:true,blue:true};
-const LINES = [['要吃什麼自己拿。','Help yourself.'],['紅皿是設計，越怪越好吃。','Red plates are design. The weirder, the tastier.'],['玉子皿是繪本，很適合配睡前。','Egg plates are picture books. Best before bed.'],['抹茶皿是遊戲，玩完記得回來結帳。','Matcha plates are games. Come back to pay.'],['青花皿是 AI 服務，苦工都給 AI。','Blue plates are AI services. AI does the chores.'],['點進去才看得到全部，不要只看盤子。','Tap in to see everything, not just the plate.']];
+const SEAL = {red:['設','D'],yellow:['繪','P'],green:['遊','G'],blue:['AI','AI']};
+const wall = $('#wall'), peek = $('#peek');
+let fEls = [];
+function renderDishes(){
+  wall.innerHTML = KINDS.map(k => { const K = D.kinds[k], ds = D.dishes.filter(d=>d.k===k);
+    return `<section class="mw ${k}" id="m-${k}" style="--rc:${KC[k]}"><header class="mw-h"><i class="seal">${T(...SEAL[k])}</i><b>${TL(K.name)}</b><span>${TL(K.motto)}</span><small>${String(ds.length).padStart(2,'0')} ${T('品','ITEMS')}</small></header>
+    <div class="mw-row">${ds.map((d,i)=>{ const r = ((d.id.length*7+i*13)%5-2)*.6; return `<a class="fuda" href="#d-${esc(d.id)}" data-id="${esc(d.id)}" style="--r:${r}deg"><b>${esc(isEN()?d.en:d.zh)}</b><em>${TL(d.menu||{zh:'洽詢',en:'Ask'})}</em>${d.b?`<span class="cp">${T('概念提案','CONCEPT')}</span>`:''}<span class="st">${T('已點','IN')}</span></a>`; }).join('')}</div></section>`; }).join('');
+  fEls = [...wall.querySelectorAll('.fuda')];
+  wall.querySelectorAll('.mw-row').forEach(r=>r.style.setProperty('--rw', r.scrollWidth-16+'px'));
+  }
+const LINES = [['要吃什麼自己點。','Order whatever you like.'],['牆上的木牌都能點，點進去看完整作品。','Every plaque on the wall is a dish. Tap in for the full work.'],['設計師那排，越怪越好吃。','The designer row: the weirder, the tastier.'],['繪本很適合配睡前。','Picture books go best before bed.'],['遊戲玩完記得回來結帳。','Play the games, then come back to pay.'],['AI 服務：苦工都給 AI。','AI services: AI does the chores.']];
 let li2 = 0; function say(txt){ const b = $('#bubble'); b.innerHTML = txt || T(...LINES[li2%LINES.length]); b.classList.remove('swap'); b.offsetWidth; b.classList.add('swap'); }
 say(); if (!RM) setInterval(()=>{ li2++; if (!$('#home').hidden) say(); }, 4200);
-function applyDim(){ pEls.forEach((el,i)=>el.classList.toggle('dim', !active[DISH[i].k])); [...$('#tags').children].forEach(p=>p.setAttribute('aria-pressed', active[p.dataset.k])); }
-$('#tags').onclick = e => { const b = e.target.closest('.ftag'); if (!b) return; const k = b.dataset.k, allOn = Object.values(active).every(Boolean);
-  if (allOn){ for (const x in active) active[x] = x===k; } else { active[k] = !active[k]; if (!Object.values(active).some(Boolean)) for (const x in active) active[x] = true; }
-  applyDim(); const K = D.kinds[k]; say(T(esc(K.plate.zh)+'：'+esc(K.motto.zh)+'。', esc(K.plate.en)+': '+esc(K.motto.en)+'.')); };
-let PD=200, PG=260, PT=1, BW=innerWidth, poff=0, pv=30, pmv=0, plx=null, ply=null, plt=0, ptarget=null, prun=false, plast=performance.now();
-function psize(){ BW = innerWidth; const th = $('#track').clientHeight; PD = Math.round(Math.max(120, Math.min(230, th*.7, BW*.34))); PG = Math.round(PD*1.32); PT = DISH.length*PG; pEls.forEach(el=>el.style.setProperty('--d',PD+'px')); }
-const bar = $('#bar');
-bar.addEventListener('pointermove', e => { const t = performance.now(); if (plx!=null){ const d = Math.abs(e.clientX-plx)+Math.abs(e.clientY-ply)*.5, dt = Math.max(8,t-plt); pmv = Math.min(2400, pmv*.6+(d/dt*1000)*.4); } plx=e.clientX; ply=e.clientY; plt=t; }, {passive:true});
-bar.addEventListener('pointerleave', () => { plx = null; });
-$('#bprev').onclick = () => { ptarget = poff-PG*2; }; $('#bnext').onclick = () => { ptarget = poff+PG*2; };
-new IntersectionObserver(es => { prun = es[0].isIntersecting; if (prun){ plast = performance.now(); requestAnimationFrame(ploop); } }, {threshold:.1}).observe($('#track'));
-function ploop(t){ if (!prun) return; const dt = Math.min(.05,(t-plast)/1000); plast = t; pmv *= Math.pow(.08,dt);
-  let tv = RM ? 0 : 30+pmv*.45;
-  if (ptarget!=null){ const d = ptarget-poff; tv = Math.sign(d)*Math.min(Math.abs(d)*4,1600); if (Math.abs(d)<1){ poff = ptarget; ptarget = null; tv = 0; } }
-  pv += (tv-pv)*Math.min(1,dt*3); poff += pv*dt; $('#chain').style.backgroundPositionX = (-poff)+'px';
-  const cx = BW/2;
-  pEls.forEach((el,i) => { const x = ((i*PG-poff)%PT+PT)%PT-PG; if (x>BW+PG){ el.style.visibility='hidden'; return; } el.style.visibility=''; const c = x+PD/2, k = Math.max(0,1-Math.abs(c-cx)/(BW*.55)); el.style.transform = `translateX(${x}px)`; el.style.filter = el.classList.contains('dim') ? '' : `brightness(${.62+.42*k})`; });
-  requestAnimationFrame(ploop); }
-platesEl.addEventListener('click', e => { const b = e.target.closest('.dish'); if (!b) return; shutter(.2); location.hash = 'd-'+DISH[+b.dataset.i].id; });
+function psize(){ wall.querySelectorAll('.mw-row').forEach(r=>r.style.setProperty('--rw', r.scrollWidth-16+'px')); }
+function showPeek(el){ const d = byId[el.dataset.id]; if (!d) return;
+  const pic = d.img && d.t!=='note' ? `<div class="ph"><img src="${esc(d.img)}" alt=""></div>` : `<div class="ph paper">${TL(d.lead)}</div>`;
+  peek.innerHTML = `${pic}<h4>${esc(isEN()?d.en:d.zh)}</h4>${d.img&&d.t!=='note'?`<p>${TL(d.lead)}</p>`:''}<div class="go"><span>${TL(d.menu||{zh:'洽詢',en:'Ask'})}</span><span>${T('點進去看 →','Tap to open →')}</span></div>`;
+  const r = el.getBoundingClientRect(), W = 270, H = peek.offsetHeight || 300;
+  let x = r.left + r.width/2 - W/2; x = Math.max(12, Math.min(innerWidth-W-12, x));
+  let y = r.bottom + 14; if (y + H > innerHeight - 10) y = Math.max(10, r.top - H - 14);
+  peek.style.left = x+'px'; peek.style.top = y+'px'; peek.classList.add('on'); }
+function hidePeek(){ peek.classList.remove('on'); }
+wall.addEventListener('pointerover', e => { if (e.pointerType!=='mouse') return; const f = e.target.closest('.fuda'); if (f) showPeek(f); });
+wall.addEventListener('pointerout', e => { const f = e.target.closest('.fuda'); if (f && !f.contains(e.relatedTarget)) hidePeek(); });
+wall.addEventListener('focusin', e => { const f = e.target.closest('.fuda'); if (f && f.matches(':focus-visible')) showPeek(f); });
+wall.addEventListener('focusout', hidePeek);
+addEventListener('scroll', hidePeek, {passive:true});
+wall.addEventListener('click', e => { const f = e.target.closest('.fuda'); if (!f) return; hidePeek(); shutter(.2); });
 
 /* ---------- order tray ---------- */
 const order = [];
 function ding(){ if (!sound||!AC) return; const t = AC.currentTime, o = AC.createOscillator(), g = AC.createGain(); o.type='sine'; o.frequency.setValueAtTime(1320,t); o.frequency.exponentialRampToValueAtTime(880,t+.25); g.gain.setValueAtTime(.12,t); g.gain.exponentialRampToValueAtTime(.001,t+.4); o.connect(g).connect(AC.destination); o.start(t); o.stop(t+.4); }
 function addOrder(id){ if (!order.includes(id)){ order.push(id); if (!play('sparkle',.8)) ding(); } renderTray(); }
-function renderTray(){ const st = $('#stack'); st.innerHTML = order.length ? order.map(id=>`<i class="${byId[id].k}" title="${esc(byId[id].en)}"></i>`).join('') : `<span class="empty">${T('托盤上還是空的。','Nothing on your tray yet.')}</span>`;
+function renderTray(){ const st = $('#stack'); st.innerHTML = order.length ? order.map(id=>`<i style="--rc:${KC[byId[id].k]}" title="${esc(isEN()?byId[id].en:byId[id].zh)}"></i>`).join('') : `<span class="empty">${T('托盤上還是空的。','Nothing on your tray yet.')}</span>`;
   const c = {red:0,yellow:0,green:0,blue:0}; order.forEach(id=>c[byId[id].k]++);
-  $('#sum').innerHTML = order.length ? KINDS.map(k=>`${TL(D.kinds[k].plate)} ${c[k]}`).join('・') : '';
-  pEls.forEach((el,i)=>el.classList.toggle('taken', order.includes(DISH[i].id))); }
+  $('#sum').innerHTML = order.length ? KINDS.filter(k=>c[k]).map(k=>`${TL(D.kinds[k].name)} ${c[k]}`).join('・') : '';
+  fEls.forEach(el=>el.classList.toggle('taken', order.includes(el.dataset.id))); }
 $('#clear').onclick = () => { if (order.length) play('aww',.5); order.length = 0; renderTray(); $('#receipt').classList.remove('show'); };
 $('#pay').onclick = () => { const r = $('#receipt'); if (!order.length){ say(T('先拿一道再結帳。','Take a dish first.')); return; }
-  const en = isEN(), lines = order.map((id,n)=>`${n+1}. [${en?D.kinds[byId[id].k].plate.en:D.kinds[byId[id].k].plate.zh}] ${en?byId[id].en:byId[id].zh}`);
-  const subj = en ? `Order from the sushi bar (${order.length} dishes)` : `壽司吧點餐單（${order.length} 道）`;
+  const en = isEN(), lines = order.map((id,n)=>`${n+1}. [${en?D.kinds[byId[id].k].name.en:D.kinds[byId[id].k].name.zh}] ${en?byId[id].en:byId[id].zh}`);
+  const subj = en ? `Order from the menu wall (${order.length} items)` : `kaka 的點餐單（${order.length} 道）`;
   const body = (en?'Hi kaka, I\'d like to talk about:\n\n':'kaka 你好，我想洽詢以下項目：\n\n')+lines.join('\n')+(en?'\n\nCompany / brand:\nUse / category:\nTerritory & timing:\n':'\n\n公司／品牌：\n用途／品類：\n地區與時程：\n');
   r.textContent = (en?`To: ${EMAIL}\nSubject: `:`寄給：${EMAIL}\n主旨：`)+subj+'\n\n'+body+(en?'\n(If your mail app didn\'t open, copy this into an email.)':'\n（如果郵件程式沒有開啟，請複製以上內容寄出。）'); r.classList.add('show');
   say(T('出餐中……','Your order is coming…')); if (!play('fanfare',.7)) ding();
@@ -149,7 +144,7 @@ $('#ab-tag').innerHTML = TL(A.tagline); $('#ab-text').innerHTML = TL(A.text); $(
 $('#ab-alias').innerHTML = A.studios.map(s=>`<span>${esc(s)}</span>`).join('') + `<span style="border-color:var(--red);color:var(--red)">= kaka Wu</span>`;
 $('#ab-shops').innerHTML = A.shops.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join('') + `<span style="color:#b9a58c">${TL(A.shopsText)}</span>`;
 $('#roles').innerHTML = KINDS.map((k,i) => { const K = D.kinds[k]; return `<a class="role" href="#bar" data-k="${k}" style="--rc:${KC[k]}"><div class="dot"></div><span class="mono" style="color:var(--mute)">0${i+1}</span><b>${TL(K.name)}</b><i>${TL(K.motto)}</i></a>`; }).join('');
-$('#roles').addEventListener('click', e => { const a = e.target.closest('.role'); if (!a) return; for (const x in active) active[x] = x===a.dataset.k; applyDim(); });
+$('#roles').addEventListener('click', e => { const a = e.target.closest('.role'); if (!a) return; e.preventDefault(); const m = $('#m-'+a.dataset.k); if (!m) return; m.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'}); m.classList.remove('flash'); m.offsetWidth; m.classList.add('flash'); });
 $('#ft-mail').href = 'mailto:'+EMAIL; $('#ft-mail').textContent = EMAIL;
 
 /* ---------- viewer ---------- */

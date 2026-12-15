@@ -677,6 +677,10 @@
    "status": {
     "zh": "進行中",
     "en": "Ongoing"
+   },
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
    }
   },
   {
@@ -712,6 +716,10 @@
    "status": {
     "zh": "設計合作提案進行中",
     "en": "Collaboration proposals in progress"
+   },
+   "menu": {
+    "zh": "洽談中",
+    "en": "By discussion"
    }
   },
   {
@@ -732,7 +740,11 @@
    ],
    "decks": [
     "phonecase"
-   ]
+   ],
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
+   }
   },
   {
    "id": "r-food",
@@ -751,7 +763,11 @@
     "img/full/fashion-1.webp",
     "img/full/fashion-16.webp",
     "img/full/fashion-13.webp"
-   ]
+   ],
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
+   }
   },
   {
    "id": "r-brand",
@@ -768,7 +784,11 @@
    "decks": [
     "brand",
     "popmart"
-   ]
+   ],
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
+   }
   },
   {
    "id": "r-craft",
@@ -787,7 +807,11 @@
    ],
    "decks": [
     "craft"
-   ]
+   ],
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
+   }
   },
   {
    "id": "r-stroller",
@@ -802,7 +826,11 @@
    },
    "decks": [
     "stroller"
-   ]
+   ],
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
+   }
   },
   {
    "id": "r-goods",
@@ -856,7 +884,11 @@
       "en": "Fuwa animated greeting card (10 s, 9:16); YANYAN pearl wallpaper"
      }
     ]
-   ]
+   ],
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
+   }
   },
   {
    "id": "y-books",
@@ -947,6 +979,10 @@
    "note": {
     "zh": "繪本系列主角之一是原創角色「薑將江將」（Jiang the Ginger）。",
     "en": "One of the series' heroes is the original character Jiang the Ginger."
+   },
+   "menu": {
+    "zh": "NT$99",
+    "en": "US$5.99"
    }
   },
   {
@@ -961,6 +997,10 @@
     "en": "Ti Jia Chong Xi, 40 chapters; My Cheat Code Is GPT, episodes 1–15."
    },
    "status": {
+    "zh": "作品已完成",
+    "en": "Completed"
+   },
+   "menu": {
     "zh": "作品已完成",
     "en": "Completed"
    }
@@ -995,6 +1035,10 @@
    "status": {
     "zh": "GamePix 已上架；各平台陸續上架中",
     "en": "Live on GamePix; more platforms coming"
+   },
+   "menu": {
+    "zh": "免費",
+    "en": "Free"
    }
   },
   {
@@ -1027,6 +1071,10 @@
    "status": {
     "zh": "GamePix 已上架；各平台陸續上架中",
     "en": "Live on GamePix; more platforms coming"
+   },
+   "menu": {
+    "zh": "US$1.99",
+    "en": "US$1.99"
    }
   },
   {
@@ -1059,6 +1107,10 @@
    "status": {
     "zh": "GamePix 已上架；各平台陸續上架中",
     "en": "Live on GamePix; more platforms coming"
+   },
+   "menu": {
+    "zh": "免費",
+    "en": "Free"
    }
   },
   {
@@ -1121,6 +1173,10 @@
    "status": {
     "zh": "已公開上線",
     "en": "Live"
+   },
+   "menu": {
+    "zh": "免費下載",
+    "en": "Free"
    }
   },
   {
@@ -1147,7 +1203,11 @@
     "img/full/shihua-01.webp",
     "img/full/liff-01.webp",
     "img/full/her-01.webp"
-   ]
+   ],
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
+   }
   },
   {
    "id": "b-psd",
@@ -1192,7 +1252,11 @@
     "zh": "Ko-fi、蝦皮、Freelancer 也已上架",
     "en": "Also on Ko-fi, Shopee and Freelancer"
    },
-   "label": "PSD"
+   "label": "PSD",
+   "menu": {
+    "zh": "NT$350 起",
+    "en": "from US$10"
+   }
   },
   {
    "id": "b-psdsub",
@@ -1260,7 +1324,11 @@
      "Fiverr",
      "https://www.fiverr.com/laolaowu/convert-your-ai-art-into-layered-psd-files-monthly-plan"
     ]
-   ]
+   ],
+   "menu": {
+    "zh": "NT$2,000／月",
+    "en": "US$69/mo"
+   }
   },
   {
    "id": "b-skills",
@@ -1308,6 +1376,10 @@
    "where": {
     "zh": "蝦皮中文版：Item 50322588980",
     "en": "Shopee (Chinese): item 50322588980"
+   },
+   "menu": {
+    "zh": "NT$350",
+    "en": "US$25"
    }
   },
   {
@@ -1342,7 +1414,11 @@
       "en": "US$35"
      }
     ]
-   ]
+   ],
+   "menu": {
+    "zh": "NT$300",
+    "en": "US$35"
+   }
   },
   {
    "id": "b-commission",
@@ -1390,6 +1466,10 @@
    "note": {
     "zh": "只接 JPG／PNG 交付；需要開發票的案子不接。",
     "en": "JPG/PNG deliverables only; no projects that require invoices."
+   },
+   "menu": {
+    "zh": "NT$1,000 起",
+    "en": "from NT$1,000"
    }
   },
   {
@@ -1406,6 +1486,10 @@
    "status": {
     "zh": "客製報告服務",
     "en": "Custom report service"
+   },
+   "menu": {
+    "zh": "洽詢",
+    "en": "Ask"
    }
   }
  ],
